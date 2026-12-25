@@ -12,3 +12,14 @@ npm run typecheck
 - `src/videos/<nama-video>/`: kode tiap video
 - `public/audio/<nama-video>/`: narasi tiap video
 - `src/fonts.ts`: Amiri (Arab) dan Poppins (Latin)
+
+## OpenMontage
+
+[OpenMontage](https://github.com/calesthio/OpenMontage) (AGPL-3.0) dipasang terpisah di `openmontage/` dan tidak ikut di-commit:
+
+```bash
+./scripts/pasang-openmontage.sh
+source openmontage/.venv/bin/activate
+```
+
+API key bersifat opsional dan diisi di `openmontage/.env`. Jangan pernah commit file itu.
