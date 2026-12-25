@@ -3,6 +3,7 @@ import '@fontsource/amiri/400.css';
 import '@fontsource/amiri/700.css';
 import '@fontsource/poppins/400.css';
 import '@fontsource/poppins/600.css';
+import '@fontsource/amiri-quran/400.css';
 
 export const FONT_ARAB = 'Amiri';
 export const FONT_LATIN = 'Poppins';
