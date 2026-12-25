@@ -1,15 +1,13 @@
-import {Teks, WARNA} from '../gaya';
-
-// Ganti dengan nama channel atau logo yang sebenarnya.
-const NAMA_CHANNEL = 'Digital Dakwah';
+import {Teks} from '../gaya';
+import {ADEGAN, NARASI} from '../timeline';
 
 export const S07: React.FC = () => (
-  <>
-    <Teks mulai={0} atas={430} ukuran={116} warna={WARNA.krem}>
-      {NAMA_CHANNEL}
-    </Teks>
-    <Teks mulai={6} atas={610} ukuran={50} font="Poppins" tebal={400}>
-      Bagikan kepada yang sedang butuh harapan.
-    </Teks>
-  </>
+  <Teks
+    mulai={NARASI.n9 - ADEGAN.S07.dari}
+    selesai={ADEGAN.S07.sampai - ADEGAN.S07.dari}
+    atas={420}
+    ukuran={120}
+  >
+    Harapan itu juga untukmu.
+  </Teks>
 );

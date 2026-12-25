@@ -1,70 +1,59 @@
 import {AbsoluteFill, Easing, random, useCurrentFrame} from 'remotion';
-import {Teks, WARNA, jalan} from '../gaya';
+import {Teks, jalan} from '../gaya';
+import {Ikan} from '../Laut';
 import {ADEGAN, KATA, NARASI} from '../timeline';
 
 const r = (f: number) => f - ADEGAN.S04.dari;
+const akhir = r(ADEGAN.S04.sampai);
 
+/** Kamera menjauh: betapa kecil dan sendirian di laut yang luas. */
 export const S04: React.FC = () => {
   const f = useCurrentFrame();
-  const naik = jalan(f, [0, 34], [760, 470]);
-  const buka = jalan(f, [r(KATA.berdoa), r(KATA.berdoa) + 60], [0, 100], Easing.inOut(Easing.quad));
-  const terang = jalan(f, [0, 200], [380, 820]);
-  const fajar = jalan(f, [r(ADEGAN.S04.sampai) - 12, r(ADEGAN.S04.sampai)], [0, 1]);
-
+  const skala = jalan(f, [0, 110], [1.5, 0.3], Easing.out(Easing.cubic));
+  const turun = jalan(f, [r(KATA.kecuali) - 4, r(KATA.kecuali) + 26], [0, 1], Easing.out(Easing.quad));
+  const gelap = jalan(f, [0, 12], [1, 0]) + jalan(f, [akhir - 10, akhir], [0, 1]);
   return (
-    <AbsoluteFill style={{backgroundColor: '#0b0a10'}}>
-      <svg width={1080} height={1920} style={{position: 'absolute'}}>
+    <AbsoluteFill>
+      <svg width={1080} height={1920}>
         <defs>
-          <radialGradient id="doa">
-            <stop offset="0" stopColor="#f0c36a" stopOpacity={0.42} />
-            <stop offset="0.5" stopColor="#b9762f" stopOpacity={0.14} />
-            <stop offset="1" stopColor="#b9762f" stopOpacity={0} />
+          <linearGradient id="dl-air" x1={0} y1={0} x2={0} y2={1}>
+            <stop offset="0" stopColor="#0f4152" />
+            <stop offset="0.55" stopColor="#092c3a" />
+            <stop offset="1" stopColor="#041118" />
+          </linearGradient>
+          <linearGradient id="dl-sinar" x1={0} y1={0} x2={0} y2={1}>
+            <stop offset="0" stopColor="#ffe7b0" stopOpacity={0.6} />
+            <stop offset="1" stopColor="#ffe7b0" stopOpacity={0} />
+          </linearGradient>
+          <radialGradient id="dl-titik">
+            <stop offset="0" stopColor="#ffdf9a" stopOpacity={0.9} />
+            <stop offset="1" stopColor="#f0a94a" stopOpacity={0} />
           </radialGradient>
         </defs>
-        <circle cx={540} cy={naik} r={terang} fill="url(#doa)" />
-        <circle cx={540} cy={naik} r={jalan(f, [0, 34], [46, 22]) + Math.sin(f / 9) * 2} fill="#fff3d0" />
-        {Array.from({length: 34}, (_, i) => (
-          <circle key={i} cx={random(`d${i}`) * 1080 + Math.sin(f / 30 + i) * 18} cy={1750 - ((random(`e${i}`) * 1500 + f * (1 + random(`g${i}`) * 2)) % 1500)} r={1.5 + random(`h${i}`) * 3} fill="#f0c36a" opacity={0.35 * Math.abs(Math.sin(f / 26 + i))} />
+        <rect width={1080} height={1920} fill="url(#dl-air)" />
+        <g opacity={turun}>
+          <polygon points="470,-20 610,-20 820,1500 260,1500" fill="url(#dl-sinar)" opacity={0.55} />
+          <polygon points="510,-20 570,-20 660,1400 420,1400" fill="url(#dl-sinar)" />
+        </g>
+        {Array.from({length: 60}, (_, i) => (
+          <circle key={i} cx={random(`l${i}`) * 1080 + Math.sin(f / 22 + i) * 8} cy={(random(`m${i}`) * 1920 - f * (0.6 + random(`o${i}`)) + 1920) % 1920} r={1 + random(`q${i}`) * 3} fill="#bfe4e6" opacity={0.25} />
         ))}
+        <g transform={`translate(540 ${1150 + Math.sin(f / 18) * 10}) scale(${skala})`}>
+          <Ikan ekor={Math.sin(f / 10) * 9} />
+          <circle cx={60} cy={10} r={130 + turun * 90} fill="url(#dl-titik)" />
+          <circle cx={60} cy={10} r={20} fill="#fff3d0" />
+        </g>
+        <rect width={1080} height={1920} fill="#04141c" opacity={gelap} />
       </svg>
-      <Teks mulai={3} selesai={r(NARASI.n5) + 8} atas={1130} ukuran={64} font="Poppins" tebal={400}>
-        Di sana, beliau berdoa:
+      <Teks mulai={r(NARASI.n4)} selesai={r(KATA.kecuali)} atas={400} ukuran={76}>
+        Tidak ada yang bisa menolong.
       </Teks>
-      <div
-        dir="rtl"
-        lang="ar"
-        style={{
-          position: 'absolute',
-          top: 560,
-          padding: '30px 0 60px',
-          left: 80,
-          right: 80,
-          textAlign: 'center',
-          fontFamily: 'Amiri Quran',
-          fontSize: 98,
-          lineHeight: 2.05,
-          color: WARNA.emas,
-          // Muncul dari kanan, searah bacaan Arab.
-          maskImage: `linear-gradient(to left, #000 ${buka * 1.15 - 15}%, transparent ${buka * 1.15}%)`,
-        }}
-      >
-        لَآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ
-        <br />
-        إِنِّي كُنتُ مِنَ ٱلظَّـٰلِمِينَ
-      </div>
-      <Teks mulai={r(NARASI.n5) + 4} atas={1090} ukuran={50} font="Poppins" tebal={600}>
-        Tidak ada tuhan selain Engkau.
+      <Teks mulai={r(KATA.mendengar)} selesai={r(KATA.kecuali)} atas={610} ukuran={76}>
+        Tidak ada yang mendengar.
       </Teks>
-      <Teks mulai={r(KATA.mahasuci)} atas={1168} ukuran={50} font="Poppins" tebal={600}>
-        Mahasuci Engkau.
+      <Teks mulai={r(KATA.kecuali)} selesai={akhir - 2} atas={480} ukuran={128}>
+        Kecuali Allah.
       </Teks>
-      <Teks mulai={r(KATA.sungguh)} atas={1246} ukuran={50} font="Poppins" tebal={600}>
-        Sungguh, aku termasuk orang-orang yang zalim.
-      </Teks>
-      <Teks mulai={r(NARASI.n5) + 4} atas={1410} ukuran={36} font="Poppins" tebal={400} warna={WARNA.emas}>
-        QS. Al-Anbiya: 87
-      </Teks>
-      <AbsoluteFill style={{backgroundColor: '#04141c', opacity: fajar}} />
     </AbsoluteFill>
   );
 };

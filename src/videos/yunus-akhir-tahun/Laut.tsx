@@ -30,7 +30,7 @@ const Kapal: React.FC = () => (
   </g>
 );
 
-const Ikan: React.FC<{ekor: number}> = ({ekor}) => (
+export const Ikan: React.FC<{ekor: number}> = ({ekor}) => (
   <g>
     <g transform={`rotate(${ekor} -330 0)`}>
       <path d="M-300 -50 Q-450 -24 -520 -8 Q-590 -110 -668 -128 Q-650 -50 -590 6 Q-650 60 -662 128 Q-580 104 -516 22 Q-430 40 -300 62Z" fill="#04141c" />
@@ -50,8 +50,8 @@ export const Laut: React.FC<{fajar?: boolean}> = ({fajar = false}) => {
   // Selalu dipakai di luar <Sequence>, jadi frame di sini absolut.
   const f = useCurrentFrame();
   const kamera = fajar
-    ? jalan(f, [ADEGAN.S05.dari, ADEGAN.S05.sampai + 6], [2900, 0], Easing.inOut(Easing.quad))
-    : jalan(f, [KATA.ikan - 12, 262], [0, 2500]);
+    ? jalan(f, [ADEGAN.S06.dari, KATA.demikianlah], [2900, 0], Easing.inOut(Easing.quad))
+    : jalan(f, [KATA.ikan - 12, 306], [0, 2500]);
   const w = fajar
     ? {
         langit: ['#12304a', '#3f6276', '#d99a6c', '#f8d59a'],
@@ -63,11 +63,11 @@ export const Laut: React.FC<{fajar?: boolean}> = ({fajar = false}) => {
       };
   const id = fajar ? 'fj' : 'ml';
   const tenang = fajar ? 0.55 : 1;
-  const tenggelam = jalan(f, [18, 92], [0, 520], Easing.in(Easing.quad));
-  const matahari = jalan(f, [ADEGAN.S05.dari + 40, ADEGAN.S07.dari], [150, -110], Easing.out(Easing.quad));
+  const tenggelam = jalan(f, [24, 126], [0, 520], Easing.in(Easing.quad));
+  const matahari = jalan(f, [ADEGAN.S06.dari + 90, ADEGAN.S07.sampai], [150, -110], Easing.out(Easing.quad));
   // Sinar dan gelembung hanya terlihat setelah kamera masuk ke air.
-  const bawahAir = jalan(kamera, [150, 900], [0, 1]);
-  const dekat = jalan(f, [222, 274], [0, 1], Easing.in(Easing.cubic));
+  const bawahAir = jalan(kamera, [1540, 2050], [0, 1]);
+  const dekat = jalan(f, [268, 322], [0, 1], Easing.in(Easing.cubic));
 
   return (
     <AbsoluteFill style={{backgroundColor: w.air[3]}}>
@@ -130,7 +130,7 @@ export const Laut: React.FC<{fajar?: boolean}> = ({fajar = false}) => {
 
         <path d={ombak(PERMUKAAN - 10, 9 * tenang, 620, f / 26)} fill={w.air[0]} opacity={0.75} />
 
-        {!fajar && f < 96 && (
+        {!fajar && f < 129 && (
           <text
             x={540}
             y={PERMUKAAN + 44 + tenggelam}
@@ -140,15 +140,15 @@ export const Laut: React.FC<{fajar?: boolean}> = ({fajar = false}) => {
             fontSize={410}
             letterSpacing={-14}
             fill="url(#angka)"
-            transform={`rotate(${jalan(f, [18, 92], [0, -7])} 540 ${PERMUKAAN})`}
+            transform={`rotate(${jalan(f, [24, 126], [0, -7])} 540 ${PERMUKAAN})`}
           >
             2026
           </text>
         )}
 
-        {!fajar && f > 80 && (
+        {!fajar && f > 118 && (
           <g
-            transform={`translate(${jalan(f, [84, 250], [-190, 640], Easing.out(Easing.quad))} ${
+            transform={`translate(${jalan(f, [122, 290], [-190, 640], Easing.out(Easing.quad))} ${
               PERMUKAAN - 32 + Math.sin(f / 13) * 11
             }) rotate(${Math.sin(f / 17) * 5}) scale(1.2)`}
           >
@@ -204,11 +204,11 @@ export const Laut: React.FC<{fajar?: boolean}> = ({fajar = false}) => {
 
         </g>
 
-        {!fajar && f > 205 && (
+        {!fajar && f > 249 && (
           <g
-            transform={`translate(${jalan(f, [205, 274], [-420, 540], Easing.out(Easing.quad))} ${
-              kamera + jalan(f, [205, 274], [1330, 940])
-            }) rotate(${jalan(f, [205, 274], [-14, 0])}) scale(${0.95 + dekat * 11})`}
+            transform={`translate(${jalan(f, [249, 322], [-420, 540], Easing.out(Easing.quad))} ${
+              kamera + jalan(f, [249, 322], [1330, 940])
+            }) rotate(${jalan(f, [249, 322], [-14, 0])}) scale(${0.95 + dekat * 11})`}
           >
             <Ikan ekor={Math.sin(f / 6) * 12} />
           </g>
