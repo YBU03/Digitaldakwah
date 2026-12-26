@@ -1,7 +1,9 @@
 import {createContext} from 'react';
 
 export const FPS = 30;
-export type Tokoh = 'narator' | 'farhan' | 'salim' | 'hendra' | 'dimas';
+export type Tokoh = 'narator' | 'farhan' | 'salim' | 'hendra' | 'dimas' | 'aku' | 'arif' | 'rina' | 'naya';
+/** Tokoh yang punya wujud di layar ('narator' dan 'aku' hanya suara). */
+export type Pemeran = Exclude<Tokoh, 'narator' | 'aku'>;
 export type Baris = {id: string; adegan: string; tokoh: Tokoh; teks: string; dari: number; lama: number; mulut: string};
 
 type Naskah = {id: string; adegan: string; tokoh: string; teks: string}[];

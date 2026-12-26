@@ -1,0 +1,205 @@
+[
+ {
+  "id": "b01",
+  "adegan": "pagi",
+  "tokoh": "aku",
+  "teks": "Sudah tiga bulan, aku membohongi istriku.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b02",
+  "adegan": "pagi",
+  "tokoh": "rina",
+  "teks": "Mas, bekalnya jangan lupa.",
+  "jeda": 0.4
+ },
+ {
+  "id": "b03",
+  "adegan": "pagi",
+  "tokoh": "naya",
+  "teks": "Semangat kerjanya, Ayah!",
+  "jeda": 0.6
+ },
+ {
+  "id": "b04",
+  "adegan": "pagi",
+  "tokoh": "aku",
+  "teks": "Setiap pagi, aku berangkat dengan kemeja kantor. Padahal, kantor itu sudah tidak membutuhkanku.",
+  "jeda": 0.9
+ },
+ {
+  "id": "b05",
+  "adegan": "phk",
+  "tokoh": "aku",
+  "teks": "Aku di-PHK. Bersama dua ratus orang lainnya.",
+  "jeda": 0.9
+ },
+ {
+  "id": "b06",
+  "adegan": "ganti",
+  "tokoh": "aku",
+  "teks": "Di pom bensin, kemeja itu kututup, dengan jaket ojek.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b07",
+  "adegan": "ganti",
+  "tokoh": "aku",
+  "teks": "Uang sekolah. Token listrik. Harga beras. Semuanya naik, kecuali pendapatanku.",
+  "jeda": 0.9
+ },
+ {
+  "id": "b08",
+  "adegan": "hujan",
+  "tokoh": "aku",
+  "teks": "Hari itu, hujan sejak pagi. Baru dapat dua orderan.",
+  "jeda": 0.8
+ },
+ {
+  "id": "b09",
+  "adegan": "hujan",
+  "tokoh": "aku",
+  "teks": "Kubuka bekal dari istriku. Lauknya selalu lengkap. Dan aku, merasa semakin bersalah.",
+  "jeda": 0.9
+ },
+ {
+  "id": "b10",
+  "adegan": "hujan",
+  "tokoh": "arif",
+  "teks": "Ya Allah, hari ini, apa yang bisa kubawa pulang?",
+  "jeda": 1.2
+ },
+ {
+  "id": "b11",
+  "adegan": "order",
+  "tokoh": "aku",
+  "teks": "Lalu, satu orderan masuk. Ambil kue, di Dapur Naya.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b12",
+  "adegan": "order",
+  "tokoh": "aku",
+  "teks": "Kuikuti petanya. Belok kiri. Lurus. Lalu, aku berhenti.",
+  "jeda": 1.0
+ },
+ {
+  "id": "b13",
+  "adegan": "order",
+  "tokoh": "aku",
+  "teks": "Titik jemputnya, adalah rumahku sendiri.",
+  "jeda": 1.7
+ },
+ {
+  "id": "b14",
+  "adegan": "pintu",
+  "tokoh": "rina",
+  "teks": "Mas Arif?",
+  "jeda": 1.0
+ },
+ {
+  "id": "b15",
+  "adegan": "pintu",
+  "tokoh": "arif",
+  "teks": "Rina. Kamu, jualan kue?",
+  "jeda": 0.8
+ },
+ {
+  "id": "b16",
+  "adegan": "pintu",
+  "tokoh": "rina",
+  "teks": "Sudah tiga bulan, Mas.",
+  "jeda": 1.1
+ },
+ {
+  "id": "b17",
+  "adegan": "pintu",
+  "tokoh": "arif",
+  "teks": "Tiga bulan? Berarti, kamu sudah tahu?",
+  "jeda": 0.8
+ },
+ {
+  "id": "b18",
+  "adegan": "pintu",
+  "tokoh": "rina",
+  "teks": "Kemeja kantor, kok pulangnya bau matahari.",
+  "jeda": 1.6
+ },
+ {
+  "id": "b19",
+  "adegan": "pintu",
+  "tokoh": "arif",
+  "teks": "Kenapa kamu diam saja?",
+  "jeda": 0.7
+ },
+ {
+  "id": "b20",
+  "adegan": "pintu",
+  "tokoh": "rina",
+  "teks": "Karena Mas berusaha keras, supaya aku tidak khawatir. Aku juga begitu.",
+  "jeda": 1.3
+ },
+ {
+  "id": "b21",
+  "adegan": "maaf",
+  "tokoh": "arif",
+  "teks": "Maafkan aku, Rin. Aku malu.",
+  "jeda": 0.9
+ },
+ {
+  "id": "b22",
+  "adegan": "maaf",
+  "tokoh": "rina",
+  "teks": "Mas kehilangan pekerjaan. Bukan kehilangan kami.",
+  "jeda": 1.6
+ },
+ {
+  "id": "b23",
+  "adegan": "naya",
+  "tokoh": "naya",
+  "teks": "Ayah, ini tabungan Naya. Buat beli bensin.",
+  "jeda": 2.0
+ },
+ {
+  "id": "b24",
+  "adegan": "malam",
+  "tokoh": "aku",
+  "teks": "Malam itu, kami makan bertiga. Satu telur, dibagi tiga.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b25",
+  "adegan": "malam",
+  "tokoh": "aku",
+  "teks": "Tapi itu, makan malam paling lega, dalam tiga bulan terakhir.",
+  "jeda": 1.1
+ },
+ {
+  "id": "b26",
+  "adegan": "baru",
+  "tokoh": "aku",
+  "teks": "Sekarang, Rina yang membuat kue. Aku, yang mengantar.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b27",
+  "adegan": "baru",
+  "tokoh": "naya",
+  "teks": "Semangat kerjanya, Ayah!",
+  "jeda": 0.9
+ },
+ {
+  "id": "b28",
+  "adegan": "hikmah",
+  "tokoh": "aku",
+  "teks": "Kalau hari ini ekonomimu sedang berat, jangan dipikul sendirian.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b29",
+  "adegan": "hikmah",
+  "tokoh": "aku",
+  "teks": "Kadang, Allah menitipkan kekuatan, lewat orang yang menunggumu di rumah.",
+  "jeda": 4.8
+ }
+]
