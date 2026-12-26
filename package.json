@@ -9,6 +9,8 @@
   "dependencies": {
     "@fontsource/amiri": "5.3.1",
     "@fontsource/amiri-quran": "5.3.1",
+    "@fontsource/great-vibes": "6.0.0",
+    "@fontsource/lora": "6.0.0",
     "@fontsource/poppins": "5.3.1",
     "@remotion/captions": "4.0.551",
     "@remotion/cli": "4.0.551",

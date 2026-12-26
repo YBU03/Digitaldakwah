@@ -23,3 +23,13 @@ source openmontage/.venv/bin/activate
 ```
 
 API key bersifat opsional dan diisi di `openmontage/.env`. Jangan pernah commit file itu.
+
+## Video kata-kata kehidupan
+
+Template 12 detik untuk doa, afirmasi, dan nasihat pendek. Untuk video baru, tambah satu blok di `src/videos/kata-kehidupan/konten.ts`, lalu:
+
+```bash
+npm run render -- Kata-BelajarIkhlas out/belajar-ikhlas.mp4 --muted
+```
+
+Pilihan `suasana`: `senja`, `malam`, `subuh`. Tanda tangan diatur lewat `TANDA_TANGAN` di `index.tsx`.
