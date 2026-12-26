@@ -1,4 +1,4 @@
-import {Teks} from '../gaya';
+import {Teks} from '../../../bersama/gaya';
 import {ADEGAN, KATA, NARASI} from '../timeline';
 
 const r = (f: number) => f - ADEGAN.S08.dari;

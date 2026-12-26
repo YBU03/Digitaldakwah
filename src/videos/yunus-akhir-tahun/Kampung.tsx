@@ -1,5 +1,5 @@
 import {AbsoluteFill, Easing, interpolateColors, random, useCurrentFrame} from 'remotion';
-import {jalan} from './gaya';
+import {jalan} from '../../bersama/gaya';
 import {ADEGAN, KATA, NARASI} from './timeline';
 
 // x, dasar, lebar, tinggi, jendela [dx, dy]

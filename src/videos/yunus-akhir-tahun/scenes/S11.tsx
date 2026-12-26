@@ -1,4 +1,4 @@
-import {Teks, WARNA} from '../gaya';
+import {Teks, WARNA} from '../../../bersama/gaya';
 
 // Ganti dengan nama channel atau logo yang sebenarnya.
 const NAMA_CHANNEL = 'Digital Dakwah';

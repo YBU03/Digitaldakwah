@@ -1,5 +1,5 @@
 import {AbsoluteFill, Easing, random, useCurrentFrame} from 'remotion';
-import {Teks, jalan} from '../gaya';
+import {Teks, jalan} from '../../../bersama/gaya';
 import {Ikan} from '../Laut';
 import {ADEGAN, KATA, NARASI} from '../timeline';
 

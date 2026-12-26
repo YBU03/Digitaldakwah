@@ -1,6 +1,6 @@
 import {AbsoluteFill, Easing, random, useCurrentFrame} from 'remotion';
-import {Ayat, DoaYunus} from '../Ayat';
-import {Teks, WARNA, jalan} from '../gaya';
+import {Ayat, DoaYunus} from '../../../bersama/Ayat';
+import {Teks, WARNA, jalan} from '../../../bersama/gaya';
 import {ADEGAN, KATA, NARASI} from '../timeline';
 
 const r = (f: number) => f - ADEGAN.S05.dari;

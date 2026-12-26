@@ -1,4 +1,4 @@
-import {Teks} from '../gaya';
+import {Teks} from '../../../bersama/gaya';
 import {ADEGAN, NARASI} from '../timeline';
 
 export const S07: React.FC = () => (

@@ -1,6 +1,6 @@
 import {AbsoluteFill, Easing, random, useCurrentFrame} from 'remotion';
 import {ADEGAN, KATA} from './timeline';
-import {jalan} from './gaya';
+import {jalan} from '../../bersama/gaya';
 
 const L = 1080;
 const PERMUKAAN = 1180;

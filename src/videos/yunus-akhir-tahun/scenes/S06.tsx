@@ -1,5 +1,5 @@
-import {Ayat} from '../Ayat';
-import {Teks, WARNA} from '../gaya';
+import {Ayat} from '../../../bersama/Ayat';
+import {Teks, WARNA} from '../../../bersama/gaya';
 import {ADEGAN, KATA, NARASI} from '../timeline';
 
 const r = (f: number) => f - ADEGAN.S06.dari;

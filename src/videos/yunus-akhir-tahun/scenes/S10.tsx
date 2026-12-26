@@ -1,5 +1,5 @@
-import {Ayat, DoaYunus} from '../Ayat';
-import {Teks, WARNA} from '../gaya';
+import {Ayat, DoaYunus} from '../../../bersama/Ayat';
+import {Teks, WARNA} from '../../../bersama/gaya';
 import {ADEGAN, NARASI} from '../timeline';
 
 const mulai = NARASI.n13 - ADEGAN.S10.dari;

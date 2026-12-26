@@ -1,4 +1,4 @@
-import {Teks} from '../gaya';
+import {Teks} from '../../../bersama/gaya';
 import {ADEGAN, KATA} from '../timeline';
 
 const akhir = ADEGAN.S01.sampai - ADEGAN.S01.dari;

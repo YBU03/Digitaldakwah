@@ -1,5 +1,5 @@
 import {AbsoluteFill, Easing, random, useCurrentFrame} from 'remotion';
-import {Teks, WARNA, jalan} from '../gaya';
+import {Teks, WARNA, jalan} from '../../../bersama/gaya';
 import {ADEGAN, KATA} from '../timeline';
 
 const r = (f: number) => f - ADEGAN.S03.dari;
