@@ -4,6 +4,8 @@ import * as kata from './videos/kata-kehidupan';
 import {KONTEN} from './videos/kata-kehidupan/konten';
 import {PanggilanIbu} from './videos/panggilan-ibu';
 import * as waktuIbu from './videos/panggilan-ibu/timeline';
+import {SandalSubuh} from './videos/sandal-subuh';
+import * as waktuSandal from './videos/sandal-subuh/waktu';
 import {SisiBelakangSulaman} from './videos/sulaman';
 import * as waktuSulaman from './videos/sulaman/timeline';
 import {YunusAkhirTahun} from './videos/yunus-akhir-tahun';
@@ -11,6 +13,14 @@ import {DURASI, FPS} from './videos/yunus-akhir-tahun/timeline';
 
 export const Root: React.FC = () => (
   <>
+    <Composition
+      id="SandalSubuh"
+      component={SandalSubuh}
+      durationInFrames={waktuSandal.DURASI}
+      fps={waktuSandal.FPS}
+      width={1080}
+      height={1920}
+    />
     <Composition
       id="SisiBelakangSulaman"
       component={SisiBelakangSulaman}

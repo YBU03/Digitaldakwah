@@ -1,0 +1,212 @@
+[
+ {
+  "id": "b01",
+  "adegan": "hujan",
+  "tokoh": "narator",
+  "teks": "Sudah tiga bulan, Farhan kehilangan pekerjaan.",
+  "jeda": 0.5
+ },
+ {
+  "id": "b02",
+  "adegan": "hujan",
+  "tokoh": "narator",
+  "teks": "Setiap subuh, ia datang ke masjid, membawa satu pertanyaan yang sama.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b03",
+  "adegan": "doa",
+  "tokoh": "farhan",
+  "teks": "Ya Allah, kenapa doaku belum juga dijawab?",
+  "jeda": 1.3
+ },
+ {
+  "id": "b04",
+  "adegan": "sandal",
+  "tokoh": "narator",
+  "teks": "Tapi setiap kali pulang, ada satu hal yang aneh.",
+  "jeda": 0.4
+ },
+ {
+  "id": "b05",
+  "adegan": "sandal",
+  "tokoh": "narator",
+  "teks": "Sandalnya selalu sudah menghadap keluar. Rapi. Siap dipakai.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b06",
+  "adegan": "sandal",
+  "tokoh": "farhan",
+  "teks": "Siapa yang melakukan ini?",
+  "jeda": 0.9
+ },
+ {
+  "id": "b07",
+  "adegan": "awal",
+  "tokoh": "narator",
+  "teks": "Suatu subuh, Farhan sengaja datang lebih awal.",
+  "jeda": 0.5
+ },
+ {
+  "id": "b08",
+  "adegan": "awal",
+  "tokoh": "narator",
+  "teks": "Di tengah gerimis, seorang bapak tua sedang jongkok, merapikan sandal satu per satu.",
+  "jeda": 0.4
+ },
+ {
+  "id": "b09",
+  "adegan": "awal",
+  "tokoh": "narator",
+  "teks": "Namanya, Pak Salim.",
+  "jeda": 0.9
+ },
+ {
+  "id": "b10",
+  "adegan": "dialog",
+  "tokoh": "farhan",
+  "teks": "Pak, kenapa repot-repot begini? Kan, tidak ada yang melihat.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b11",
+  "adegan": "dialog",
+  "tokoh": "salim",
+  "teks": "Ada, Nak. Allah melihat.",
+  "jeda": 1.1
+ },
+ {
+  "id": "b12",
+  "adegan": "dialog",
+  "tokoh": "farhan",
+  "teks": "Tapi, Bapak dapat apa?",
+  "jeda": 0.6
+ },
+ {
+  "id": "b13",
+  "adegan": "dialog",
+  "tokoh": "salim",
+  "teks": "Orang yang keluar dari sini, baru saja mengadu kepada Allah. Bapak cuma ingin, langkah pertamanya terasa ringan.",
+  "jeda": 1.1
+ },
+ {
+  "id": "b14",
+  "adegan": "kaki",
+  "tokoh": "narator",
+  "teks": "Farhan terdiam. Lalu ia melihat kaki Pak Salim. Tanpa alas.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b15",
+  "adegan": "jawab",
+  "tokoh": "farhan",
+  "teks": "Sandal Bapak sendiri, mana?",
+  "jeda": 0.6
+ },
+ {
+  "id": "b16",
+  "adegan": "jawab",
+  "tokoh": "salim",
+  "teks": "Kemarin, ada yang pulang tanpa sandal. Mungkin, dia lebih butuh.",
+  "jeda": 1.3
+ },
+ {
+  "id": "b17",
+  "adegan": "berantakan",
+  "tokoh": "narator",
+  "teks": "Tiga hari kemudian, sandal-sandal itu berantakan. Pak Salim jatuh sakit.",
+  "jeda": 0.8
+ },
+ {
+  "id": "b18",
+  "adegan": "montase",
+  "tokoh": "narator",
+  "teks": "Tanpa disuruh siapa pun, Farhan jongkok, dan mulai merapikan.",
+  "jeda": 0.4
+ },
+ {
+  "id": "b19",
+  "adegan": "montase",
+  "tokoh": "narator",
+  "teks": "Hari pertama. Hari kedua. Hari ketujuh.",
+  "jeda": 0.5
+ },
+ {
+  "id": "b20",
+  "adegan": "montase",
+  "tokoh": "narator",
+  "teks": "Anehnya, hatinya tidak lagi sesak. Ia bahkan lupa, sudah berapa lama ia menganggur.",
+  "jeda": 0.9
+ },
+ {
+  "id": "b21",
+  "adegan": "tawaran",
+  "tokoh": "hendra",
+  "teks": "Mas. Seminggu ini, saya perhatikan kamu.",
+  "jeda": 0.4
+ },
+ {
+  "id": "b22",
+  "adegan": "tawaran",
+  "tokoh": "farhan",
+  "teks": "Maaf, Pak. Saya cuma merapikan sandal.",
+  "jeda": 0.5
+ },
+ {
+  "id": "b23",
+  "adegan": "tawaran",
+  "tokoh": "hendra",
+  "teks": "Justru itu. Saya mencari orang yang tetap jujur, saat tidak ada yang melihat.",
+  "jeda": 0.5
+ },
+ {
+  "id": "b24",
+  "adegan": "tawaran",
+  "tokoh": "hendra",
+  "teks": "Besok, kamu bisa mulai kerja?",
+  "jeda": 1.3
+ },
+ {
+  "id": "b25",
+  "adegan": "rumah",
+  "tokoh": "narator",
+  "teks": "Dengan gaji pertamanya, Farhan membeli satu hal.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b26",
+  "adegan": "rumah",
+  "tokoh": "farhan",
+  "teks": "Pak Salim. Ini, sandal untuk Bapak.",
+  "jeda": 0.8
+ },
+ {
+  "id": "b27",
+  "adegan": "rumah",
+  "tokoh": "salim",
+  "teks": "Terima kasih, Nak. Semoga Allah meringankan setiap langkahmu.",
+  "jeda": 1.3
+ },
+ {
+  "id": "b28",
+  "adegan": "akhir",
+  "tokoh": "narator",
+  "teks": "Subuh itu, Farhan akhirnya mengerti. Doanya tidak pernah diabaikan.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b29",
+  "adegan": "akhir",
+  "tokoh": "narator",
+  "teks": "Allah sudah menjawabnya, lewat sepasang sandal.",
+  "jeda": 1.4
+ },
+ {
+  "id": "b30",
+  "adegan": "hikmah",
+  "tokoh": "narator",
+  "teks": "Jangan remehkan kebaikan kecil. Mungkin, di situlah jawaban doamu.",
+  "jeda": 4.6
+ }
+]
