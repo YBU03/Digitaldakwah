@@ -1,0 +1,219 @@
+[
+ {
+  "id": "b01",
+  "adegan": "kini",
+  "tokoh": "narator",
+  "teks": "Enam bulan berlalu, sejak Farhan mendapat pekerjaan.",
+  "jeda": 0.4
+ },
+ {
+  "id": "b02",
+  "adegan": "kini",
+  "tokoh": "narator",
+  "teks": "Gajinya naik. Teleponnya tidak pernah berhenti berdering.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b03",
+  "adegan": "kini",
+  "tokoh": "farhan",
+  "teks": "Iya, Pak. Siap. Malam ini, saya lembur lagi.",
+  "jeda": 0.8
+ },
+ {
+  "id": "b04",
+  "adegan": "alarm",
+  "tokoh": "narator",
+  "teks": "Dulu, ia yang paling awal datang ke masjid.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b05",
+  "adegan": "alarm",
+  "tokoh": "farhan",
+  "teks": "Besok saja. Hari ini, capek sekali.",
+  "jeda": 0.8
+ },
+ {
+  "id": "b06",
+  "adegan": "alarm",
+  "tokoh": "narator",
+  "teks": "Besok, menjadi lusa. Lusa, menjadi berminggu-minggu.",
+  "jeda": 1.0
+ },
+ {
+  "id": "b07",
+  "adegan": "kosong",
+  "tokoh": "narator",
+  "teks": "Di masjid, Pak Salim masih merapikan sandal. Ditemani cucunya, Dimas.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b08",
+  "adegan": "kosong",
+  "tokoh": "dimas",
+  "teks": "Kek, kenapa yang ini dikosongkan?",
+  "jeda": 0.6
+ },
+ {
+  "id": "b09",
+  "adegan": "kosong",
+  "tokoh": "salim",
+  "teks": "Itu, tempat sandal Kak Farhan.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b10",
+  "adegan": "kosong",
+  "tokoh": "dimas",
+  "teks": "Tapi, dia kan tidak datang.",
+  "jeda": 1.0
+ },
+ {
+  "id": "b11",
+  "adegan": "kosong",
+  "tokoh": "salim",
+  "teks": "Belum datang, Nak. Belum.",
+  "jeda": 1.6
+ },
+ {
+  "id": "b12",
+  "adegan": "malam",
+  "tokoh": "narator",
+  "teks": "Malam itu, Farhan tidak bisa tidur.",
+  "jeda": 0.5
+ },
+ {
+  "id": "b13",
+  "adegan": "malam",
+  "tokoh": "narator",
+  "teks": "Semua yang dulu ia minta, sudah ada. Tapi, kenapa hatinya terasa kosong?",
+  "jeda": 0.9
+ },
+ {
+  "id": "b14",
+  "adegan": "malam",
+  "tokoh": "narator",
+  "teks": "Lalu, matanya tertuju pada sandal lamanya. Berdebu.",
+  "jeda": 1.1
+ },
+ {
+  "id": "b15",
+  "adegan": "lari",
+  "tokoh": "narator",
+  "teks": "Begitu azan terdengar, Farhan berlari ke masjid.",
+  "jeda": 0.8
+ },
+ {
+  "id": "b16",
+  "adegan": "celah",
+  "tokoh": "narator",
+  "teks": "Di depan tangga, sandal berjajar rapi. Tapi, ada satu tempat yang kosong.",
+  "jeda": 0.8
+ },
+ {
+  "id": "b17",
+  "adegan": "celah",
+  "tokoh": "dimas",
+  "teks": "Kak Farhan, ya? Itu tempat Kakak.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b18",
+  "adegan": "celah",
+  "tokoh": "dimas",
+  "teks": "Kakek mengosongkannya setiap subuh. Sudah empat puluh hari.",
+  "jeda": 1.0
+ },
+ {
+  "id": "b19",
+  "adegan": "celah",
+  "tokoh": "farhan",
+  "teks": "Empat puluh hari?",
+  "jeda": 1.3
+ },
+ {
+  "id": "b20",
+  "adegan": "doa",
+  "tokoh": "narator",
+  "teks": "Dari balik pintu, Farhan mendengar namanya disebut.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b21",
+  "adegan": "doa",
+  "tokoh": "salim",
+  "teks": "Ya Allah, Engkau sudah memberi Farhan pekerjaan.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b22",
+  "adegan": "doa",
+  "tokoh": "salim",
+  "teks": "Jangan biarkan pekerjaan itu, menjauhkannya dari-Mu.",
+  "jeda": 1.9
+ },
+ {
+  "id": "b23",
+  "adegan": "maaf",
+  "tokoh": "farhan",
+  "teks": "Pak. Waktu susah, saya datang setiap hari. Waktu senang, saya malah lupa.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b24",
+  "adegan": "maaf",
+  "tokoh": "farhan",
+  "teks": "Saya malu, Pak.",
+  "jeda": 1.0
+ },
+ {
+  "id": "b25",
+  "adegan": "maaf",
+  "tokoh": "salim",
+  "teks": "Malu itu, tanda hatimu masih hidup, Nak.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b26",
+  "adegan": "maaf",
+  "tokoh": "salim",
+  "teks": "Yang penting, kamu sudah pulang.",
+  "jeda": 1.5
+ },
+ {
+  "id": "b27",
+  "adegan": "isi",
+  "tokoh": "narator",
+  "teks": "Subuh itu, tempat yang kosong, akhirnya terisi.",
+  "jeda": 1.3
+ },
+ {
+  "id": "b28",
+  "adegan": "esok",
+  "tokoh": "narator",
+  "teks": "Keesokan harinya, Farhan kembali merapikan sandal. Dan ia menyisakan, satu tempat kosong.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b29",
+  "adegan": "esok",
+  "tokoh": "dimas",
+  "teks": "Itu untuk siapa, Kak?",
+  "jeda": 0.7
+ },
+ {
+  "id": "b30",
+  "adegan": "esok",
+  "tokoh": "farhan",
+  "teks": "Untuk siapa saja, yang sedang mencari jalan pulang.",
+  "jeda": 1.6
+ },
+ {
+  "id": "b31",
+  "adegan": "hikmah",
+  "tokoh": "narator",
+  "teks": "Kalau hari ini hidupmu sedang lapang, jangan lupa, kepada siapa dulu kamu meminta.",
+  "jeda": 4.8
+ }
+]

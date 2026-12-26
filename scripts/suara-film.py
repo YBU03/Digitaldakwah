@@ -28,6 +28,7 @@ TOKOH = {
     "farhan": (PRIA, "-2%", "+4Hz", 1.05),
     "salim": (PRIA, "-14%", "-8Hz", 0.87),
     "hendra": (PRIA, "+2%", "-2Hz", 0.95),
+    "dimas": (WANITA, "+4%", "+14Hz", 1.2),
 }
 # Ejaan khusus untuk pelafalan. Teks di layar tidak berubah.
 UCAPAN = {"Allah": "Alloh"}
