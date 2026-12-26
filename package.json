@@ -9,6 +9,7 @@
   "dependencies": {
     "@fontsource/amiri": "5.3.1",
     "@fontsource/amiri-quran": "5.3.1",
+    "@fontsource/fraunces": "6.0.0",
     "@fontsource/great-vibes": "6.0.0",
     "@fontsource/lora": "6.0.0",
     "@fontsource/poppins": "5.3.1",
