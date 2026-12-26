@@ -20,7 +20,7 @@ def desir(dur, k, vol):
 
 # Benang putus (frame 128).
 t = np.arange(int(0.3 * SR)) / SR
-tambah(128 / 30, 0.45 * np.exp(-t * 30) * np.sin(2 * np.pi * (900 * np.exp(-t * 14) + 120) * t) + 0.3 * rng.standard_normal(len(t)) * np.exp(-t * 90))
+tambah(128 / 30, 0.2 * np.exp(-t * 30) * np.sin(2 * np.pi * (900 * np.exp(-t * 14) + 120) * t) + 0.07 * rng.standard_normal(len(t)) * np.exp(-t * 90))
 tambah(158 / 30, desir(1.6, 8, 0.05))  # benang naik
 tambah(238 / 30, desir(1.5, 6, 0.09))  # benang ditarik pergi
 tambah(396 / 30, desir(1.2, 20, 0.5))  # kain dibalik
