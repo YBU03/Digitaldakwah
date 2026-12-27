@@ -1,0 +1,184 @@
+[
+ {
+  "id": "b01",
+  "adegan": "form",
+  "tokoh": "petugas",
+  "teks": "Pekerjaan Ibu?",
+  "jeda": 0.4
+ },
+ {
+  "id": "b02",
+  "adegan": "form",
+  "tokoh": "sari",
+  "teks": "Ibu rumah tangga, Pak.",
+  "jeda": 0.4
+ },
+ {
+  "id": "b03",
+  "adegan": "form",
+  "tokoh": "petugas",
+  "teks": "Oh. Tidak bekerja, ya.",
+  "jeda": 1.2
+ },
+ {
+  "id": "b04",
+  "adegan": "form",
+  "tokoh": "hati",
+  "teks": "Tidak bekerja. Dua kata itu, kubawa pulang.",
+  "jeda": 0.9
+ },
+ {
+  "id": "b05",
+  "adegan": "kerja",
+  "tokoh": "hati",
+  "teks": "Jam empat pagi, aku sudah bangun. Memasak. Mencuci. Menyapu. Menyetrika. Jam sebelas malam, baru bisa duduk.",
+  "jeda": 0.9
+ },
+ {
+  "id": "b06",
+  "adegan": "pasar",
+  "tokoh": "hati",
+  "teks": "Di pasar, semua harga naik. Hanya uang belanjaku, yang tetap.",
+  "jeda": 1.5
+ },
+ {
+  "id": "b07",
+  "adegan": "makan",
+  "tokoh": "hati",
+  "teks": "Malam itu, ayamnya hanya cukup untuk tiga. Padahal, kami berempat.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b08",
+  "adegan": "makan",
+  "tokoh": "raka",
+  "teks": "Ibu, kok tidak makan?",
+  "jeda": 0.5
+ },
+ {
+  "id": "b09",
+  "adegan": "makan",
+  "tokoh": "sari",
+  "teks": "Ibu sudah kenyang.",
+  "jeda": 1.5
+ },
+ {
+  "id": "b10",
+  "adegan": "lelah",
+  "tokoh": "dani",
+  "teks": "Kemejaku belum disetrika? Kamu seharian di rumah, ngapain saja?",
+  "jeda": 1.2
+ },
+ {
+  "id": "b11",
+  "adegan": "lelah",
+  "tokoh": "hati",
+  "teks": "Aku tidak menjawab. Aku hanya, mencuci piring lebih pelan.",
+  "jeda": 1.0
+ },
+ {
+  "id": "b12",
+  "adegan": "lelah",
+  "tokoh": "sari",
+  "teks": "Ya Allah, kalau tidak ada yang melihat lelahku, cukup Engkau yang tahu.",
+  "jeda": 1.4
+ },
+ {
+  "id": "b13",
+  "adegan": "sakit",
+  "tokoh": "hati",
+  "teks": "Lalu suatu pagi, tubuhku tidak sanggup bangun.",
+  "jeda": 1.0
+ },
+ {
+  "id": "b14",
+  "adegan": "kacau",
+  "tokoh": "hati",
+  "teks": "Untuk pertama kalinya, Mas Dani mengerjakan semuanya. Baru jam sepuluh, ia sudah kehabisan napas.",
+  "jeda": 0.9
+ },
+ {
+  "id": "b15",
+  "adegan": "buku",
+  "tokoh": "raka",
+  "teks": "Yah, uang belanjanya, ada di buku Ibu.",
+  "jeda": 0.8
+ },
+ {
+  "id": "b16",
+  "adegan": "buku",
+  "tokoh": "dani",
+  "teks": "Susu Alya. Buku tulis Raka. Vitamin Ayah.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b17",
+  "adegan": "buku",
+  "tokoh": "dani",
+  "teks": "Sandal Ibu, bulan depan.",
+  "jeda": 0.8
+ },
+ {
+  "id": "b18",
+  "adegan": "buku",
+  "tokoh": "dani",
+  "teks": "Bulan depan. Bulan depan. Sudah sembilan bulan.",
+  "jeda": 1.3
+ },
+ {
+  "id": "b19",
+  "adegan": "buku",
+  "tokoh": "dani",
+  "teks": "Ayam, tiga potong. Ibu, sudah kenyang.",
+  "jeda": 2.2
+ },
+ {
+  "id": "b20",
+  "adegan": "maaf",
+  "tokoh": "dani",
+  "teks": "Sar, kamu tidak pernah kenyang, ya?",
+  "jeda": 1.4
+ },
+ {
+  "id": "b21",
+  "adegan": "maaf",
+  "tokoh": "dani",
+  "teks": "Maafkan aku. Aku pulang ke rumah yang rapi, dan mengira, rumah itu rapi sendiri.",
+  "jeda": 1.8
+ },
+ {
+  "id": "b22",
+  "adegan": "ulang",
+  "tokoh": "hati",
+  "teks": "Minggu depannya, formulir itu kami isi ulang.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b23",
+  "adegan": "ulang",
+  "tokoh": "raka",
+  "teks": "Pekerjaan Ibu. Semuanya.",
+  "jeda": 1.4
+ },
+ {
+  "id": "b24",
+  "adegan": "duluan",
+  "tokoh": "dani",
+  "teks": "Malam ini, Ibu makan duluan.",
+  "jeda": 1.8
+ },
+ {
+  "id": "b25",
+  "adegan": "hikmah",
+  "tokoh": "hati",
+  "teks": "Untukmu, yang lelahnya tidak pernah ditulis, di kolom mana pun.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b26",
+  "adegan": "hikmah",
+  "tokoh": "hati",
+  "teks": "Allah mencatat semuanya.",
+  "jeda": 5.4
+ }
+]

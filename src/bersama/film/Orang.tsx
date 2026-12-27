@@ -25,12 +25,16 @@ const RUPA: Record<Pemeran, Rupa> = {
   bima: {kulit: '#c48e62', kulitGelap: '#a06c46', baju: '#46618c', bajuGelap: '#344a6e', sarung: ['#3a3f48', '#3a3f48', '#3a3f48'], rambut: '#1f1918'},
   ibu: {kulit: '#c9976e', kulitGelap: '#a57450', baju: '#8d7bb0', bajuGelap: '#6f5f92', sarung: ['#8d7bb0', '#8d7bb0', '#8d7bb0'], rambut: '#d3e2d8'},
   salsa: {kulit: '#cb966c', kulitGelap: '#a87650', baju: '#d9826f', bajuGelap: '#b96554', sarung: ['#d9826f', '#d9826f', '#d9826f'], rambut: '#fbeee0'},
+  sari: {kulit: '#cd9a71', kulitGelap: '#aa7852', baju: '#4f9a80', bajuGelap: '#3a7a64', sarung: ['#4f9a80', '#4f9a80', '#4f9a80'], rambut: '#f2e6d2'},
+  dani: {kulit: '#bd865a', kulitGelap: '#996640', baju: '#a4564c', bajuGelap: '#83413a', sarung: ['#39404a', '#39404a', '#39404a'], rambut: '#1f1a19'},
+  raka: {kulit: '#c78f64', kulitGelap: '#a36d47', baju: '#5b8ec4', bajuGelap: '#4371a3', sarung: ['#8a5a3c', '#8a5a3c', '#8a5a3c'], rambut: '#211a18'},
+  alya: {kulit: '#cf9b72', kulitGelap: '#ab7952', baju: '#e3b04b', bajuGelap: '#c09034', sarung: ['#e3b04b', '#e3b04b', '#e3b04b'], rambut: '#f6cfc4'},
   dimas: {kulit: '#c48a60', kulitGelap: '#a16a45', baju: '#e08a4a', bajuGelap: '#bd6c33', sarung: ['#2f6b4f', '#4a8f6b', '#e9dfb8'], rambut: '#1d1716'},
 };
 
-const HIJAB: Pemeran[] = ['rina', 'naya', 'ibu', 'salsa'];
-const CELANA: Pemeran[] = ['hendra', 'arif', 'bima'];
-const ANAK: Pemeran[] = ['dimas', 'naya', 'salsa'];
+const HIJAB: Pemeran[] = ['rina', 'naya', 'ibu', 'salsa', 'sari', 'alya'];
+const CELANA: Pemeran[] = ['hendra', 'arif', 'bima', 'dani', 'raka'];
+const ANAK: Pemeran[] = ['dimas', 'naya', 'salsa', 'raka', 'alya'];
 
 const TURUN: Record<Pose, number> = {berdiri: 0, jongkok: 150, duduk: 208, bangku: 96};
 
@@ -118,7 +122,7 @@ const Kepala: React.FC<{siapa: Pemeran; r: Rupa; lihat: number; tunduk: number; 
           </g>
         )}
         {siapa === 'salim' && <path d="M-25 34 Q-12 22 0 28 Q12 22 25 34 Q12 33 0 34 Q-12 33 -25 34Z" fill={r.rambut} />}
-        {siapa === 'hendra' && <path d="M-21 32 Q-10 23 0 27 Q10 23 21 32 Q8 32 0 32 Q-8 32 -21 32Z" fill={r.rambut} />}
+        {(siapa === 'hendra' || siapa === 'dani') && <path d="M-21 32 Q-10 23 0 27 Q10 23 21 32 Q8 32 0 32 Q-8 32 -21 32Z" fill={r.rambut} />}
         {buka > 1 ? (
           <g>
             <ellipse cx={0} cy={41} rx={13 - buka * 0.25} ry={2.4 + buka * 1.05} fill="#4b1a1a" />
@@ -128,7 +132,7 @@ const Kepala: React.FC<{siapa: Pemeran; r: Rupa; lihat: number; tunduk: number; 
           <path d={`M-13 ${40 - senyum * 2} Q0 ${40 + senyum * 9} 13 ${40 - senyum * 2}`} stroke="#5a2420" strokeWidth={4} fill="none" strokeLinecap="round" />
         )}
       </g>
-      {siapa === 'arif' && <path d="M-57 -6 Q-64 -52 -46 -72 Q-20 -98 22 -92 Q64 -82 57 -6 Q54 -30 47 -44 Q20 -44 -4 -58 Q-24 -40 -46 -40 Q-53 -28 -57 -6Z" fill={r.rambut} />}
+      {(siapa === 'arif' || siapa === 'dani') && <path d="M-57 -6 Q-64 -52 -46 -72 Q-20 -98 22 -92 Q64 -82 57 -6 Q54 -30 47 -44 Q20 -44 -4 -58 Q-24 -40 -46 -40 Q-53 -28 -57 -6Z" fill={r.rambut} />}
       {siapa === 'arif' && <path d="M-22 60 Q0 50 22 60 Q14 76 0 77 Q-14 76 -22 60Z" fill={r.rambut} opacity={0.75} />}
       {HIJAB.includes(siapa) && (
         <>
@@ -145,7 +149,7 @@ const Kepala: React.FC<{siapa: Pemeran; r: Rupa; lihat: number; tunduk: number; 
           <path d="M-52 10 Q-44 70 0 82 Q44 70 52 10" stroke="#222" strokeWidth={5} fill="none" />
         </>
       )}
-      {(siapa === 'bima' || (siapa === 'farhan' && !peci)) && (
+      {(siapa === 'bima' || siapa === 'raka' || (siapa === 'farhan' && !peci)) && (
         <path d="M-57 -6 Q-68 -58 -42 -78 Q-10 -104 30 -88 Q68 -72 57 -6 Q54 -30 46 -42 Q30 -40 16 -54 Q-8 -36 -36 -44 Q-52 -30 -57 -6Z" fill={r.rambut} />
       )}
       {siapa === 'farhan' && peci && (

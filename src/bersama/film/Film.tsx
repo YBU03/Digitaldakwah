@@ -16,6 +16,12 @@ const NAMA: Record<Tokoh, [string, string] | null> = {
   bima: ['Bima', '#a9cdf5'],
   ibu: ['Ibu', '#f6d3a6'],
   salsa: ['Salsa', '#f7b9b0'],
+  hati: null,
+  petugas: ['Petugas', '#cfd6dd'],
+  sari: ['Sari', '#a9dfc4'],
+  dani: ['Dani', '#f0b9a6'],
+  raka: ['Raka', '#a9d0f5'],
+  alya: ['Alya', '#f7dc7e'],
 };
 
 /** Pecah teks panjang menjadi potongan pendek; durasinya sebanding dengan jumlah huruf. */
@@ -36,11 +42,14 @@ const potongan = (teks: string, dari: number, lama: number) => {
   });
 };
 
-const Takarir: React.FC<{semua: Baris[]}> = ({semua}) => {
+/** Potongan subtitle yang waktunya ditentukan sendiri: id baris ke [teks, frame sejak baris mulai]. */
+export type Ketukan = Record<string, [string, number][]>;
+
+const Takarir: React.FC<{semua: Baris[]; ketukan?: Ketukan}> = ({semua, ketukan}) => {
   const f = useCurrentFrame();
   const b = semua.find((x) => f >= x.dari - 2 && f < x.dari + x.lama + 8);
   if (!b) return null;
-  const potong = potongan(b.teks, b.dari, b.lama);
+  const potong = ketukan?.[b.id]?.map(([isi, t]) => ({isi, mulai: b.dari + t})) ?? potongan(b.teks, b.dari, b.lama);
   const p = potong.filter((x) => f >= x.mulai - 2).pop() ?? potong[0];
   const nama = NAMA[b.tokoh];
   return (
@@ -82,8 +91,9 @@ export const Film: React.FC<{
   ayat: string;
   sumber: string;
   waktu: {DURASI: number; BARIS: Baris[]};
+  ketukan?: Ketukan;
   children: React.ReactNode;
-}> = ({audio, judul, sub, ayat, sumber, waktu: {DURASI, BARIS}, children}) => {
+}> = ({audio, judul, sub, ayat, sumber, ketukan, waktu: {DURASI, BARIS}, children}) => {
   const f = useCurrentFrame();
   const akhir = BARIS[BARIS.length - 1];
   return (
@@ -92,7 +102,7 @@ export const Film: React.FC<{
         {children}
         <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%,transparent 60%,rgba(0,0,0,.28)),linear-gradient(180deg,transparent 66%,rgba(4,8,16,.66) 86%)'}} />
         {f < 90 && <Judul judul={judul} sub={sub} />}
-        <Takarir semua={BARIS} />
+        <Takarir semua={BARIS} ketukan={ketukan} />
         <Penutup mulai={akhir.dari + akhir.lama + 8} ayat={ayat} sumber={sumber} />
         <AbsoluteFill style={{background: '#05080f', opacity: jalan(f, [DURASI - 12, DURASI], [0, 1])}} />
         {BARIS.map((b) => (
