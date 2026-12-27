@@ -22,8 +22,15 @@ const RUPA: Record<Pemeran, Rupa> = {
   arif: {kulit: '#c08a5e', kulitGelap: '#9c6a43', baju: '#a9c4e4', bajuGelap: '#86a3c6', sarung: ['#33383f', '#33383f', '#33383f'], rambut: '#231c1a'},
   rina: {kulit: '#d2a077', kulitGelap: '#b07f58', baju: '#c9788c', bajuGelap: '#a85c70', sarung: ['#c9788c', '#c9788c', '#c9788c'], rambut: '#f0d3c6'},
   naya: {kulit: '#cf9a70', kulitGelap: '#ab7850', baju: '#6fa8a0', bajuGelap: '#538880', sarung: ['#6fa8a0', '#6fa8a0', '#6fa8a0'], rambut: '#f7dc8e'},
+  bima: {kulit: '#c48e62', kulitGelap: '#a06c46', baju: '#46618c', bajuGelap: '#344a6e', sarung: ['#3a3f48', '#3a3f48', '#3a3f48'], rambut: '#1f1918'},
+  ibu: {kulit: '#c9976e', kulitGelap: '#a57450', baju: '#8d7bb0', bajuGelap: '#6f5f92', sarung: ['#8d7bb0', '#8d7bb0', '#8d7bb0'], rambut: '#d3e2d8'},
+  salsa: {kulit: '#cb966c', kulitGelap: '#a87650', baju: '#d9826f', bajuGelap: '#b96554', sarung: ['#d9826f', '#d9826f', '#d9826f'], rambut: '#fbeee0'},
   dimas: {kulit: '#c48a60', kulitGelap: '#a16a45', baju: '#e08a4a', bajuGelap: '#bd6c33', sarung: ['#2f6b4f', '#4a8f6b', '#e9dfb8'], rambut: '#1d1716'},
 };
+
+const HIJAB: Pemeran[] = ['rina', 'naya', 'ibu', 'salsa'];
+const CELANA: Pemeran[] = ['hendra', 'arif', 'bima'];
+const ANAK: Pemeran[] = ['dimas', 'naya', 'salsa'];
 
 const TURUN: Record<Pose, number> = {berdiri: 0, jongkok: 150, duduk: 208, bangku: 96};
 
@@ -92,7 +99,7 @@ const Kepala: React.FC<{siapa: Pemeran; r: Rupa; lihat: number; tunduk: number; 
               </>
             )}
             <path d={`M${-12 * s} ${-21 + alis * (alis < 0 ? 9 : -5)} Q0 ${-27 - alis * (alis < 0 ? 2 : 7)} ${13 * s} ${-19 - alis * 4}`} stroke={siapa === 'salim' ? '#eae5db' : '#2a1c18'} strokeWidth={siapa === 'salim' ? 7 : 6} fill="none" strokeLinecap="round" />
-            {siapa === 'salim' && <path d={`M${s * 14} 2 l${s * 9} -4 M${s * 14} 7 l${s * 9} 2`} stroke={r.kulitGelap} strokeWidth={2.4} strokeLinecap="round" />}
+            {(siapa === 'salim' || siapa === 'ibu') && <path d={`M${s * 14} 2 l${s * 9} -4 M${s * 14} 7 l${s * 9} 2`} stroke={r.kulitGelap} strokeWidth={2.4} strokeLinecap="round" />}
           </g>
         ))}
         {siapa === 'hendra' && (
@@ -123,7 +130,7 @@ const Kepala: React.FC<{siapa: Pemeran; r: Rupa; lihat: number; tunduk: number; 
       </g>
       {siapa === 'arif' && <path d="M-57 -6 Q-64 -52 -46 -72 Q-20 -98 22 -92 Q64 -82 57 -6 Q54 -30 47 -44 Q20 -44 -4 -58 Q-24 -40 -46 -40 Q-53 -28 -57 -6Z" fill={r.rambut} />}
       {siapa === 'arif' && <path d="M-22 60 Q0 50 22 60 Q14 76 0 77 Q-14 76 -22 60Z" fill={r.rambut} opacity={0.75} />}
-      {(siapa === 'rina' || siapa === 'naya') && (
+      {HIJAB.includes(siapa) && (
         <>
           <path fillRule="evenodd" d="M0 -98 C-62 -98 -78 -46 -74 6 C-72 52 -88 84 -98 112 Q-52 168 0 176 Q52 168 98 112 C88 84 72 52 74 6 C78 -46 62 -98 0 -98Z M0 -56 C40 -56 50 -30 48 6 C46 44 26 71 0 72 C-26 71 -46 44 -48 6 C-50 -30 -40 -56 0 -56Z" fill={r.rambut} />
           <path d="M-50 -20 Q-46 -62 0 -64 Q46 -62 50 -20" stroke="#000" strokeOpacity={0.14} strokeWidth={6} fill="none" />
@@ -138,7 +145,7 @@ const Kepala: React.FC<{siapa: Pemeran; r: Rupa; lihat: number; tunduk: number; 
           <path d="M-52 10 Q-44 70 0 82 Q44 70 52 10" stroke="#222" strokeWidth={5} fill="none" />
         </>
       )}
-      {siapa === 'farhan' && !peci && (
+      {(siapa === 'bima' || (siapa === 'farhan' && !peci)) && (
         <path d="M-57 -6 Q-68 -58 -42 -78 Q-10 -104 30 -88 Q68 -72 57 -6 Q54 -30 46 -42 Q30 -40 16 -54 Q-8 -36 -36 -44 Q-52 -30 -57 -6Z" fill={r.rambut} />
       )}
       {siapa === 'farhan' && peci && (
@@ -193,8 +200,8 @@ export const Orang: React.FC<{
 }> = ({siapa, x, y, s = 0.72, pose = 'berdiri', condong = 0, lihat = 0, tunduk = 0, miring = 0, kiri = [9, 4], kanan = [9, 4], alis = 0, senyum = 0, langkah = 0, alas = '#4a3020', pejam, air, busana, helm, bawaKanan}) => {
   const f = useCurrentFrame();
   const dialog = useContext(DialogContext);
-  const celana = siapa === 'hendra' || siapa === 'arif' || busana === 'kerja';
-  const polos = siapa === 'hendra' || siapa === 'arif' || siapa === 'rina' || siapa === 'naya';
+  const celana = CELANA.includes(siapa) || busana === 'kerja';
+  const polos = CELANA.includes(siapa) || HIJAB.includes(siapa);
   const r = busana === 'ojek' ? {...RUPA[siapa], baju: '#e0702f', bajuGelap: '#b9541d'} : busana === 'kerja' ? {...RUPA[siapa], baju: '#6d7fa8', bajuGelap: '#53638a'} : busana === 'rumah' ? {...RUPA[siapa], baju: '#9aa7bd', bajuGelap: '#7b89a2'} : RUPA[siapa];
   const id = `sr-${siapa}`;
   const napas = Math.sin(f / 24 + siapa.length) * 1.8;
@@ -254,7 +261,7 @@ export const Orang: React.FC<{
         {busana === 'kerja' && <path d="M26 -392h34v22h-34z" fill="#e2b23c" />}
         <path d="M0 -446 V-352" stroke={r.bajuGelap} strokeWidth={12} />
         {[-432, -406, -380].map((b) => <circle key={b} cx={0} cy={b} r={3} fill="#fff7e4" />)}
-        <g transform={`translate(${lihat * 4} ${-540 + napas}) rotate(${miring} 0 60) ${siapa === 'dimas' || siapa === 'naya' ? 'translate(0 -16) scale(1.32)' : ''}`}>
+        <g transform={`translate(${lihat * 4} ${-540 + napas}) rotate(${miring} 0 60) ${ANAK.includes(siapa) ? 'translate(0 -16) scale(1.32)' : ''}`}>
           <Kepala siapa={siapa} r={r} lihat={lihat} tunduk={tunduk} alis={alis} senyum={senyum} buka={bukaanMulut(dialog, siapa, f)} pejam={pejam} air={air} peci={!busana} helm={helm} />
         </g>
         <LenganGambar sisi={-1} sudut={langkah ? [kiri[0] + ayun * 12, kiri[1] + ayun * 16] : kiri} r={r} />

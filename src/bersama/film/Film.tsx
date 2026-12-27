@@ -13,6 +13,9 @@ const NAMA: Record<Tokoh, [string, string] | null> = {
   arif: ['Arif', '#ffc48a'],
   rina: ['Rina', '#f3b7c4'],
   naya: ['Naya', '#f7dc7e'],
+  bima: ['Bima', '#a9cdf5'],
+  ibu: ['Ibu', '#f6d3a6'],
+  salsa: ['Salsa', '#f7b9b0'],
 };
 
 /** Pecah teks panjang menjadi potongan pendek; durasinya sebanding dengan jumlah huruf. */
@@ -52,7 +55,7 @@ const Judul: React.FC<{judul: string; sub: string}> = ({judul, sub}) => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{alignItems: 'center', paddingTop: 190, opacity: jalan(f, [70, 88], [1, 0]), fontFamily: 'Fraunces', color: '#fff6e2', textShadow: '0 4px 30px rgba(0,0,0,.7)'}}>
-      <div style={{fontSize: judul.length > 12 ? 118 : 136, fontWeight: 600, lineHeight: 1}}>{judul}</div>
+      <div style={{fontSize: judul.length > 15 ? 104 : judul.length > 12 ? 118 : 136, fontWeight: 600, lineHeight: 1}}>{judul}</div>
       <div style={{fontSize: 44, fontStyle: 'italic', marginTop: 22}}>{sub}</div>
     </AbsoluteFill>
   );
