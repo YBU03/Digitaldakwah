@@ -1,0 +1,170 @@
+[
+ {
+  "id": "b01",
+  "adegan": "foto",
+  "tokoh": "fikri",
+  "teks": "Bu, kok Ibu tidak ada di foto?",
+  "jeda": 0.4
+ },
+ {
+  "id": "b02",
+  "adegan": "foto",
+  "tokoh": "ratna",
+  "teks": "Kan Ibu, yang memotret, Nak.",
+  "jeda": 1.3
+ },
+ {
+  "id": "b03",
+  "adegan": "album",
+  "tokoh": "hati",
+  "teks": "Ulang tahun Fikri, aku yang memotret. Lebaran, aku yang memotret. Liburan, aku lagi.",
+  "jeda": 0.9
+ },
+ {
+  "id": "b04",
+  "adegan": "sepatu",
+  "tokoh": "hati",
+  "teks": "Sepatu Fikri sobek, kubelikan yang baru. Kerudungku sobek, kujahit lagi.",
+  "jeda": 1.1
+ },
+ {
+  "id": "b05",
+  "adegan": "demam",
+  "tokoh": "hati",
+  "teks": "Saat Nala demam, tiga malam aku tidak tidur.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b06",
+  "adegan": "demam",
+  "tokoh": "yudi",
+  "teks": "Kamu pucat. Sakit?",
+  "jeda": 0.5
+ },
+ {
+  "id": "b07",
+  "adegan": "demam",
+  "tokoh": "ratna",
+  "teks": "Aku tidak apa-apa, Mas.",
+  "jeda": 1.4
+ },
+ {
+  "id": "b08",
+  "adegan": "pantai",
+  "tokoh": "yudi",
+  "teks": "Rat, tolong fotokan kami, ya!",
+  "jeda": 0.7
+ },
+ {
+  "id": "b09",
+  "adegan": "pantai",
+  "tokoh": "hati",
+  "teks": "Satu, dua, tiga. Tidak ada yang bertanya, Ibu berdiri di mana.",
+  "jeda": 1.3
+ },
+ {
+  "id": "b10",
+  "adegan": "doa",
+  "tokoh": "ratna",
+  "teks": "Ya Allah, tidak apa-apa mereka tidak melihatku. Asal Engkau melihatku.",
+  "jeda": 1.6
+ },
+ {
+  "id": "b11",
+  "adegan": "tugas",
+  "tokoh": "hati",
+  "teks": "Lalu suatu hari, Fikri mendapat tugas dari sekolah. Membawa foto, bersama Ibu.",
+  "jeda": 0.8
+ },
+ {
+  "id": "b12",
+  "adegan": "cari",
+  "tokoh": "yudi",
+  "teks": "Pasti ada. Kita punya dua ribu foto.",
+  "jeda": 1.8
+ },
+ {
+  "id": "b13",
+  "adegan": "cari",
+  "tokoh": "yudi",
+  "teks": "Kok, tidak ada?",
+  "jeda": 1.4
+ },
+ {
+  "id": "b14",
+  "adegan": "cari",
+  "tokoh": "fikri",
+  "teks": "Ada, Yah. Lihat, di pintu.",
+  "jeda": 1.8
+ },
+ {
+  "id": "b15",
+  "adegan": "temu",
+  "tokoh": "yudi",
+  "teks": "Di foto ini, tangannya.",
+  "jeda": 1.2
+ },
+ {
+  "id": "b16",
+  "adegan": "temu",
+  "tokoh": "yudi",
+  "teks": "Di foto ini, bayangannya.",
+  "jeda": 1.7
+ },
+ {
+  "id": "b17",
+  "adegan": "temu",
+  "tokoh": "yudi",
+  "teks": "Ibumu ada di semua foto. Ayah, yang tidak pernah melihat.",
+  "jeda": 2.0
+ },
+ {
+  "id": "b18",
+  "adegan": "maaf",
+  "tokoh": "yudi",
+  "teks": "Rat, sepuluh tahun kamu memotret kami. Tidak sekali pun, aku memotretmu.",
+  "jeda": 1.0
+ },
+ {
+  "id": "b19",
+  "adegan": "maaf",
+  "tokoh": "ratna",
+  "teks": "Tidak apa-apa, Mas.",
+  "jeda": 0.8
+ },
+ {
+  "id": "b20",
+  "adegan": "maaf",
+  "tokoh": "yudi",
+  "teks": "Jangan bilang tidak apa-apa lagi.",
+  "jeda": 1.8
+ },
+ {
+  "id": "b21",
+  "adegan": "tengah",
+  "tokoh": "hati",
+  "teks": "Sore itu, untuk pertama kalinya, aku berdiri di tengah.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b22",
+  "adegan": "tengah",
+  "tokoh": "fikri",
+  "teks": "Satu, dua, tiga!",
+  "jeda": 2.8
+ },
+ {
+  "id": "b23",
+  "adegan": "hikmah",
+  "tokoh": "hati",
+  "teks": "Untukmu, yang selalu ada, tapi jarang terlihat.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b24",
+  "adegan": "hikmah",
+  "tokoh": "hati",
+  "teks": "Allah, tidak pernah luput melihatmu.",
+  "jeda": 5.4
+ }
+]

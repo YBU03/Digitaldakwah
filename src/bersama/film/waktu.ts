@@ -1,7 +1,7 @@
 import {createContext} from 'react';
 
 export const FPS = 30;
-export type Tokoh = 'narator' | 'farhan' | 'salim' | 'hendra' | 'dimas' | 'aku' | 'arif' | 'rina' | 'naya' | 'bima' | 'ibu' | 'salsa' | 'hati' | 'petugas' | 'sari' | 'dani' | 'raka' | 'alya' | 'nisa' | 'tika' | 'karto' | 'ujang' | 'hana';
+export type Tokoh = 'narator' | 'farhan' | 'salim' | 'hendra' | 'dimas' | 'aku' | 'arif' | 'rina' | 'naya' | 'bima' | 'ibu' | 'salsa' | 'hati' | 'petugas' | 'sari' | 'dani' | 'raka' | 'alya' | 'nisa' | 'tika' | 'karto' | 'ujang' | 'hana' | 'ratna' | 'yudi' | 'fikri' | 'nala';
 /** Tokoh yang punya wujud di layar ('narator', 'aku', 'hati', dan 'petugas' hanya suara). */
 export type Pemeran = Exclude<Tokoh, 'narator' | 'aku' | 'hati' | 'petugas'>;
 export type Baris = {id: string; adegan: string; tokoh: Tokoh; teks: string; dari: number; lama: number; mulut: string};

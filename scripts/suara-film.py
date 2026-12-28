@@ -45,6 +45,9 @@ TOKOH = {
     "karto": (PRIA, "-10%", "-6Hz", 0.9),
     "ujang": (WANITA, "-4%", "+9Hz", 1.13),
     "hana": (WANITA, "+4%", "+16Hz", 1.23),
+    "ratna": (WANITA, "-7%", "-4Hz", 0.97),
+    "yudi": (PRIA, "-4%", "-1Hz", 0.99),
+    "fikri": (WANITA, "+2%", "+12Hz", 1.17),
     "dimas": (WANITA, "+4%", "+14Hz", 1.2),
 }
 # Ejaan khusus untuk pelafalan. Teks di layar tidak berubah.

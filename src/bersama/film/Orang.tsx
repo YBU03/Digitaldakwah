@@ -34,12 +34,16 @@ const RUPA: Record<Pemeran, Rupa> = {
   karto: {kulit: '#a86f49', kulitGelap: '#865434', baju: '#8b8a5c', bajuGelap: '#6d6c44', sarung: ['#4b4238', '#4b4238', '#4b4238'], rambut: '#6d6762'},
   ujang: {kulit: '#b57c53', kulitGelap: '#92603c', baju: '#7fa85a', bajuGelap: '#638742', sarung: ['#5a4a3c', '#5a4a3c', '#5a4a3c'], rambut: '#1e1816'},
   hana: {kulit: '#cf9c73', kulitGelap: '#ac7a54', baju: '#e59a4d', bajuGelap: '#c27c34', sarung: ['#e59a4d', '#e59a4d', '#e59a4d'], rambut: '#fdeccb'},
+  ratna: {kulit: '#cb976d', kulitGelap: '#a87650', baju: '#94506f', bajuGelap: '#753c57', sarung: ['#94506f', '#94506f', '#94506f'], rambut: '#f0d5dd'},
+  yudi: {kulit: '#c08a5f', kulitGelap: '#9c6a44', baju: '#3f7f92', bajuGelap: '#2f6474', sarung: ['#39404a', '#39404a', '#39404a'], rambut: '#241d1b'},
+  fikri: {kulit: '#c68f65', kulitGelap: '#a26e48', baju: '#dda63a', bajuGelap: '#b98726', sarung: ['#4a5563', '#4a5563', '#4a5563'], rambut: '#231b19'},
+  nala: {kulit: '#cd9a71', kulitGelap: '#aa7852', baju: '#7fae6a', bajuGelap: '#638f50', sarung: ['#7fae6a', '#7fae6a', '#7fae6a'], rambut: '#fbf0d9'},
   dimas: {kulit: '#c48a60', kulitGelap: '#a16a45', baju: '#e08a4a', bajuGelap: '#bd6c33', sarung: ['#2f6b4f', '#4a8f6b', '#e9dfb8'], rambut: '#1d1716'},
 };
 
-const HIJAB: Pemeran[] = ['rina', 'naya', 'ibu', 'salsa', 'sari', 'alya', 'nisa', 'tika', 'hana'];
-const CELANA: Pemeran[] = ['hendra', 'arif', 'bima', 'dani', 'raka', 'karto', 'ujang'];
-const ANAK: Pemeran[] = ['dimas', 'naya', 'salsa', 'raka', 'alya', 'ujang', 'hana'];
+const HIJAB: Pemeran[] = ['rina', 'naya', 'ibu', 'salsa', 'sari', 'alya', 'nisa', 'tika', 'hana', 'ratna', 'nala'];
+const CELANA: Pemeran[] = ['hendra', 'arif', 'bima', 'dani', 'raka', 'karto', 'ujang', 'yudi', 'fikri'];
+const ANAK: Pemeran[] = ['dimas', 'naya', 'salsa', 'raka', 'alya', 'ujang', 'hana', 'fikri', 'nala'];
 
 const TURUN: Record<Pose, number> = {berdiri: 0, jongkok: 150, duduk: 208, bangku: 96};
 
@@ -111,7 +115,7 @@ const Kepala: React.FC<{siapa: Pemeran; r: Rupa; lihat: number; tunduk: number; 
             {(siapa === 'salim' || siapa === 'ibu' || siapa === 'karto') && <path d={`M${s * 14} 2 l${s * 9} -4 M${s * 14} 7 l${s * 9} 2`} stroke={r.kulitGelap} strokeWidth={2.4} strokeLinecap="round" />}
           </g>
         ))}
-        {siapa === 'hendra' && (
+        {(siapa === 'hendra' || siapa === 'yudi') && (
           <g fill="none" stroke="#1c1c22" strokeWidth={4}>
             <rect x={-41} y={-19} width={34} height={27} rx={9} />
             <rect x={7} y={-19} width={34} height={27} rx={9} />
@@ -137,7 +141,7 @@ const Kepala: React.FC<{siapa: Pemeran; r: Rupa; lihat: number; tunduk: number; 
           <path d={`M-13 ${40 - senyum * 2} Q0 ${40 + senyum * 9} 13 ${40 - senyum * 2}`} stroke="#5a2420" strokeWidth={4} fill="none" strokeLinecap="round" />
         )}
       </g>
-      {(siapa === 'arif' || siapa === 'dani') && <path d="M-57 -6 Q-64 -52 -46 -72 Q-20 -98 22 -92 Q64 -82 57 -6 Q54 -30 47 -44 Q20 -44 -4 -58 Q-24 -40 -46 -40 Q-53 -28 -57 -6Z" fill={r.rambut} />}
+      {(siapa === 'arif' || siapa === 'dani' || siapa === 'yudi') && <path d="M-57 -6 Q-64 -52 -46 -72 Q-20 -98 22 -92 Q64 -82 57 -6 Q54 -30 47 -44 Q20 -44 -4 -58 Q-24 -40 -46 -40 Q-53 -28 -57 -6Z" fill={r.rambut} />}
       {siapa === 'arif' && <path d="M-22 60 Q0 50 22 60 Q14 76 0 77 Q-14 76 -22 60Z" fill={r.rambut} opacity={0.75} />}
       {HIJAB.includes(siapa) && (
         <>
@@ -154,7 +158,7 @@ const Kepala: React.FC<{siapa: Pemeran; r: Rupa; lihat: number; tunduk: number; 
           <path d="M-52 10 Q-44 70 0 82 Q44 70 52 10" stroke="#222" strokeWidth={5} fill="none" />
         </>
       )}
-      {(siapa === 'bima' || siapa === 'raka' || siapa === 'ujang' || (siapa === 'farhan' && !peci)) && (
+      {(siapa === 'bima' || siapa === 'raka' || siapa === 'ujang' || siapa === 'fikri' || (siapa === 'farhan' && !peci)) && (
         <path d="M-57 -6 Q-68 -58 -42 -78 Q-10 -104 30 -88 Q68 -72 57 -6 Q54 -30 46 -42 Q30 -40 16 -54 Q-8 -36 -36 -44 Q-52 -30 -57 -6Z" fill={r.rambut} />
       )}
       {siapa === 'farhan' && peci && (
