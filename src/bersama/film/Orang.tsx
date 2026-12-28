@@ -29,12 +29,17 @@ const RUPA: Record<Pemeran, Rupa> = {
   dani: {kulit: '#bd865a', kulitGelap: '#996640', baju: '#a4564c', bajuGelap: '#83413a', sarung: ['#39404a', '#39404a', '#39404a'], rambut: '#1f1a19'},
   raka: {kulit: '#c78f64', kulitGelap: '#a36d47', baju: '#5b8ec4', bajuGelap: '#4371a3', sarung: ['#8a5a3c', '#8a5a3c', '#8a5a3c'], rambut: '#211a18'},
   alya: {kulit: '#cf9b72', kulitGelap: '#ab7952', baju: '#e3b04b', bajuGelap: '#c09034', sarung: ['#e3b04b', '#e3b04b', '#e3b04b'], rambut: '#f6cfc4'},
+  nisa: {kulit: '#cf9c73', kulitGelap: '#ac7a54', baju: '#6a71b0', bajuGelap: '#525890', sarung: ['#6a71b0', '#6a71b0', '#6a71b0'], rambut: '#e6e2f2'},
+  tika: {kulit: '#d6a57c', kulitGelap: '#b3835c', baju: '#c65f80', bajuGelap: '#a24865', sarung: ['#3d3a4a', '#3d3a4a', '#3d3a4a'], rambut: '#f7e3e0'},
+  karto: {kulit: '#a86f49', kulitGelap: '#865434', baju: '#8b8a5c', bajuGelap: '#6d6c44', sarung: ['#4b4238', '#4b4238', '#4b4238'], rambut: '#6d6762'},
+  ujang: {kulit: '#b57c53', kulitGelap: '#92603c', baju: '#7fa85a', bajuGelap: '#638742', sarung: ['#5a4a3c', '#5a4a3c', '#5a4a3c'], rambut: '#1e1816'},
+  hana: {kulit: '#cf9c73', kulitGelap: '#ac7a54', baju: '#e59a4d', bajuGelap: '#c27c34', sarung: ['#e59a4d', '#e59a4d', '#e59a4d'], rambut: '#fdeccb'},
   dimas: {kulit: '#c48a60', kulitGelap: '#a16a45', baju: '#e08a4a', bajuGelap: '#bd6c33', sarung: ['#2f6b4f', '#4a8f6b', '#e9dfb8'], rambut: '#1d1716'},
 };
 
-const HIJAB: Pemeran[] = ['rina', 'naya', 'ibu', 'salsa', 'sari', 'alya'];
-const CELANA: Pemeran[] = ['hendra', 'arif', 'bima', 'dani', 'raka'];
-const ANAK: Pemeran[] = ['dimas', 'naya', 'salsa', 'raka', 'alya'];
+const HIJAB: Pemeran[] = ['rina', 'naya', 'ibu', 'salsa', 'sari', 'alya', 'nisa', 'tika', 'hana'];
+const CELANA: Pemeran[] = ['hendra', 'arif', 'bima', 'dani', 'raka', 'karto', 'ujang'];
+const ANAK: Pemeran[] = ['dimas', 'naya', 'salsa', 'raka', 'alya', 'ujang', 'hana'];
 
 const TURUN: Record<Pose, number> = {berdiri: 0, jongkok: 150, duduk: 208, bangku: 96};
 
@@ -103,7 +108,7 @@ const Kepala: React.FC<{siapa: Pemeran; r: Rupa; lihat: number; tunduk: number; 
               </>
             )}
             <path d={`M${-12 * s} ${-21 + alis * (alis < 0 ? 9 : -5)} Q0 ${-27 - alis * (alis < 0 ? 2 : 7)} ${13 * s} ${-19 - alis * 4}`} stroke={siapa === 'salim' ? '#eae5db' : '#2a1c18'} strokeWidth={siapa === 'salim' ? 7 : 6} fill="none" strokeLinecap="round" />
-            {(siapa === 'salim' || siapa === 'ibu') && <path d={`M${s * 14} 2 l${s * 9} -4 M${s * 14} 7 l${s * 9} 2`} stroke={r.kulitGelap} strokeWidth={2.4} strokeLinecap="round" />}
+            {(siapa === 'salim' || siapa === 'ibu' || siapa === 'karto') && <path d={`M${s * 14} 2 l${s * 9} -4 M${s * 14} 7 l${s * 9} 2`} stroke={r.kulitGelap} strokeWidth={2.4} strokeLinecap="round" />}
           </g>
         ))}
         {siapa === 'hendra' && (
@@ -122,7 +127,7 @@ const Kepala: React.FC<{siapa: Pemeran; r: Rupa; lihat: number; tunduk: number; 
           </g>
         )}
         {siapa === 'salim' && <path d="M-25 34 Q-12 22 0 28 Q12 22 25 34 Q12 33 0 34 Q-12 33 -25 34Z" fill={r.rambut} />}
-        {(siapa === 'hendra' || siapa === 'dani') && <path d="M-21 32 Q-10 23 0 27 Q10 23 21 32 Q8 32 0 32 Q-8 32 -21 32Z" fill={r.rambut} />}
+        {(siapa === 'hendra' || siapa === 'dani' || siapa === 'karto') && <path d="M-21 32 Q-10 23 0 27 Q10 23 21 32 Q8 32 0 32 Q-8 32 -21 32Z" fill={r.rambut} />}
         {buka > 1 ? (
           <g>
             <ellipse cx={0} cy={41} rx={13 - buka * 0.25} ry={2.4 + buka * 1.05} fill="#4b1a1a" />
@@ -149,7 +154,7 @@ const Kepala: React.FC<{siapa: Pemeran; r: Rupa; lihat: number; tunduk: number; 
           <path d="M-52 10 Q-44 70 0 82 Q44 70 52 10" stroke="#222" strokeWidth={5} fill="none" />
         </>
       )}
-      {(siapa === 'bima' || siapa === 'raka' || (siapa === 'farhan' && !peci)) && (
+      {(siapa === 'bima' || siapa === 'raka' || siapa === 'ujang' || (siapa === 'farhan' && !peci)) && (
         <path d="M-57 -6 Q-68 -58 -42 -78 Q-10 -104 30 -88 Q68 -72 57 -6 Q54 -30 46 -42 Q30 -40 16 -54 Q-8 -36 -36 -44 Q-52 -30 -57 -6Z" fill={r.rambut} />
       )}
       {siapa === 'farhan' && peci && (
@@ -171,6 +176,13 @@ const Kepala: React.FC<{siapa: Pemeran; r: Rupa; lihat: number; tunduk: number; 
           <path d="M-57 -4 Q-62 -34 -50 -48 H50 Q62 -34 57 -4 Q52 -26 48 -34 H-48 Q-52 -26 -57 -4Z" fill={r.rambut} />
           <path d="M-54 -38 Q-54 -98 0 -102 Q54 -98 54 -38 Q0 -54 -54 -38Z" fill="#f7f3ea" />
           <path d="M-53 -46 Q0 -62 53 -46 M-50 -60 Q0 -76 50 -60 M-42 -76 Q0 -92 42 -76" stroke="#cfc5b0" strokeWidth={3.5} fill="none" strokeDasharray="6 4" />
+        </>
+      )}
+      {siapa === 'karto' && (
+        <>
+          <path d="M-57 -4 Q-62 -34 -50 -50 H50 Q62 -34 57 -4 Q52 -26 46 -34 H-46 Q-52 -26 -57 -4Z" fill={r.rambut} />
+          <path d="M-118 -34 Q-30 -84 0 -132 Q30 -84 118 -34 Q0 -12 -118 -34Z" fill="#d8b36c" />
+          <path d="M-86 -40 Q-20 -78 0 -126 M86 -40 Q20 -78 0 -126 M-40 -28 Q-10 -70 0 -126 M40 -28 Q10 -70 0 -126" stroke="#a9833f" strokeWidth={3} fill="none" opacity={0.7} />
         </>
       )}
       {siapa === 'hendra' && <path d="M-57 -8 Q-66 -56 -40 -74 Q0 -96 40 -76 Q66 -58 57 -8 Q54 -32 44 -42 Q10 -36 -14 -52 Q-30 -38 -46 -38 Q-54 -30 -57 -8Z" fill={r.rambut} />}

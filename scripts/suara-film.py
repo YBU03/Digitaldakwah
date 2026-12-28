@@ -40,6 +40,11 @@ TOKOH = {
     "dani": (PRIA, "-3%", "-3Hz", 0.96),
     "raka": (WANITA, "+2%", "+12Hz", 1.17),
     "petugas": (PRIA, "+3%", "+2Hz", 1.04),
+    "nisa": (WANITA, "-6%", "-3Hz", 0.98),
+    "tika": (WANITA, "+3%", "+5Hz", 1.06),
+    "karto": (PRIA, "-10%", "-6Hz", 0.9),
+    "ujang": (WANITA, "-4%", "+9Hz", 1.13),
+    "hana": (WANITA, "+4%", "+16Hz", 1.23),
     "dimas": (WANITA, "+4%", "+14Hz", 1.2),
 }
 # Ejaan khusus untuk pelafalan. Teks di layar tidak berubah.

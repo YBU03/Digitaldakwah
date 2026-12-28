@@ -1,0 +1,184 @@
+[
+ {
+  "id": "b01",
+  "adegan": "sindir",
+  "tokoh": "tika",
+  "teks": "Sarjana, kok cuma di dapur?",
+  "jeda": 0.5
+ },
+ {
+  "id": "b02",
+  "adegan": "sindir",
+  "tokoh": "tika",
+  "teks": "Sayang ijazahnya, nganggur.",
+  "jeda": 1.3
+ },
+ {
+  "id": "b03",
+  "adegan": "lemari",
+  "tokoh": "hati",
+  "teks": "Namaku Nisa. Ijazahku ada di lemari, di bawah tumpukan seprai.",
+  "jeda": 1.0
+ },
+ {
+  "id": "b04",
+  "adegan": "grup",
+  "tokoh": "hati",
+  "teks": "Di grup alumni, teman-temanku memamerkan kantor baru. Aku mau memotret apa? Cucian?",
+  "jeda": 1.2
+ },
+ {
+  "id": "b05",
+  "adegan": "sayur",
+  "tokoh": "hati",
+  "teks": "Setiap pagi, Pak Karto, tukang sayur, lewat depan rumah. Anaknya, Ujang, selalu ikut. Sembilan tahun, belum bisa membaca.",
+  "jeda": 0.8
+ },
+ {
+  "id": "b06",
+  "adegan": "sayur",
+  "tokoh": "nisa",
+  "teks": "Ujang, mau belajar bareng Hana?",
+  "jeda": 0.6
+ },
+ {
+  "id": "b07",
+  "adegan": "sayur",
+  "tokoh": "karto",
+  "teks": "Tapi, saya tidak bisa bayar, Bu.",
+  "jeda": 0.5
+ },
+ {
+  "id": "b08",
+  "adegan": "sayur",
+  "tokoh": "nisa",
+  "teks": "Bayar pakai bayam saja, Pak.",
+  "jeda": 1.1
+ },
+ {
+  "id": "b09",
+  "adegan": "belajar",
+  "tokoh": "hati",
+  "teks": "Sejak itu, dapurku punya dua murid. Sambil menggoreng tempe, aku mengajari mereka mengeja.",
+  "jeda": 0.5
+ },
+ {
+  "id": "b10",
+  "adegan": "belajar",
+  "tokoh": "ujang",
+  "teks": "Be, u, bu. Ka, u, ku. Buku!",
+  "jeda": 0.3
+ },
+ {
+  "id": "b11",
+  "adegan": "belajar",
+  "tokoh": "hana",
+  "teks": "Hore, Kak Ujang bisa!",
+  "jeda": 1.2
+ },
+ {
+  "id": "b12",
+  "adegan": "tanya",
+  "tokoh": "hati",
+  "teks": "Suatu malam, ada yang bertanya di grup. Nisa sekarang jadi apa? Aku mengetik lama. Lalu, kuhapus.",
+  "jeda": 1.0
+ },
+ {
+  "id": "b13",
+  "adegan": "doa",
+  "tokoh": "nisa",
+  "teks": "Ya Allah, apakah ilmuku sia-sia?",
+  "jeda": 1.6
+ },
+ {
+  "id": "b14",
+  "adegan": "surat",
+  "tokoh": "hati",
+  "teks": "Tiga bulan kemudian, Pak Karto datang tanpa gerobak. Di tangannya, ada amplop yang sudah menguning.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b15",
+  "adegan": "surat",
+  "tokoh": "karto",
+  "teks": "Ini surat istri saya, Bu. Ditulis, sebelum dia meninggal.",
+  "jeda": 0.8
+ },
+ {
+  "id": "b16",
+  "adegan": "surat",
+  "tokoh": "karto",
+  "teks": "Tujuh tahun saya simpan. Saya tidak bisa membaca. Malu, minta dibacakan orang.",
+  "jeda": 1.2
+ },
+ {
+  "id": "b17",
+  "adegan": "surat",
+  "tokoh": "nisa",
+  "teks": "Biar Ujang yang baca, ya, Pak.",
+  "jeda": 1.6
+ },
+ {
+  "id": "b18",
+  "adegan": "baca",
+  "tokoh": "ujang",
+  "teks": "Pak. Kalau, surat ini, sudah terbaca,",
+  "jeda": 0.7
+ },
+ {
+  "id": "b19",
+  "adegan": "baca",
+  "tokoh": "ujang",
+  "teks": "berarti, anak kita, sudah pintar.",
+  "jeda": 1.7
+ },
+ {
+  "id": "b20",
+  "adegan": "baca",
+  "tokoh": "ujang",
+  "teks": "Terima kasih, sudah menjaganya.",
+  "jeda": 2.4
+ },
+ {
+  "id": "b21",
+  "adegan": "haru",
+  "tokoh": "hati",
+  "teks": "Pak Karto menangis. Dan aku, baru mengerti.",
+  "jeda": 0.8
+ },
+ {
+  "id": "b22",
+  "adegan": "haru",
+  "tokoh": "karto",
+  "teks": "Bu Nisa, ilmu Ibu tidak nganggur. Tujuh tahun surat ini diam. Hari ini, dia bicara.",
+  "jeda": 1.7
+ },
+ {
+  "id": "b23",
+  "adegan": "jawab",
+  "tokoh": "hati",
+  "teks": "Malamnya, kujawab pertanyaan di grup itu.",
+  "jeda": 0.5
+ },
+ {
+  "id": "b24",
+  "adegan": "jawab",
+  "tokoh": "nisa",
+  "teks": "Aku jadi ibu. Dan dapurku, jadi sekolah.",
+  "jeda": 1.8
+ },
+ {
+  "id": "b25",
+  "adegan": "hikmah",
+  "tokoh": "hati",
+  "teks": "Untukmu, yang merasa ilmunya berhenti di dapur.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b26",
+  "adegan": "hikmah",
+  "tokoh": "hati",
+  "teks": "Allah melihat, setiap huruf yang kamu ajarkan.",
+  "jeda": 5.2
+ }
+]
