@@ -1,0 +1,184 @@
+[
+ {
+  "id": "b01",
+  "adegan": "temu",
+  "tokoh": "aku",
+  "teks": "Gelang emas. Tergeletak di lantai. Dan, tidak ada yang melihat.",
+  "jeda": 1.0
+ },
+ {
+  "id": "b02",
+  "adegan": "kenal",
+  "tokoh": "aku",
+  "teks": "Namaku Darma. Dua puluh tahun, aku mengepel terminal ini.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b03",
+  "adegan": "kenal",
+  "tokoh": "aku",
+  "teks": "Pagi itu, di sakuku hanya ada dua puluh ribu. Dan selembar resep, yang belum kutebus.",
+  "jeda": 1.0
+ },
+ {
+  "id": "b04",
+  "adegan": "rumah",
+  "tokoh": "lila",
+  "teks": "Ayah, dada Lila sesak lagi.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b05",
+  "adegan": "rumah",
+  "tokoh": "aku",
+  "teks": "Kata dokter, Lila harus dioperasi. Biayanya, lebih besar dari gajiku setahun.",
+  "jeda": 1.1
+ },
+ {
+  "id": "b06",
+  "adegan": "bimbang",
+  "tokoh": "aku",
+  "teks": "Gelang ini, cukup.",
+  "jeda": 1.1
+ },
+ {
+  "id": "b07",
+  "adegan": "bimbang",
+  "tokoh": "aku",
+  "teks": "Tidak ada kamera. Tidak ada orang. Hanya aku,",
+  "jeda": 0.9
+ },
+ {
+  "id": "b08",
+  "adegan": "bimbang",
+  "tokoh": "aku",
+  "teks": "dan Allah.",
+  "jeda": 2.0
+ },
+ {
+  "id": "b09",
+  "adegan": "lapor",
+  "tokoh": "darma",
+  "teks": "Pak Jaka, tolong umumkan. Ada gelang yang tertinggal.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b10",
+  "adegan": "lapor",
+  "tokoh": "jaka",
+  "teks": "Kamu yakin, Dar? Anakmu kan, sedang sakit.",
+  "jeda": 0.8
+ },
+ {
+  "id": "b11",
+  "adegan": "lapor",
+  "tokoh": "darma",
+  "teks": "Anak saya memang sakit, Pak. Tapi ini, bukan milik kami.",
+  "jeda": 1.3
+ },
+ {
+  "id": "b12",
+  "adegan": "nenek",
+  "tokoh": "aku",
+  "teks": "Satu jam kemudian, seorang nenek datang. Tangannya gemetar.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b13",
+  "adegan": "nenek",
+  "tokoh": "nenek",
+  "teks": "Itu, satu-satunya harta saya, Nak.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b14",
+  "adegan": "nenek",
+  "tokoh": "nenek",
+  "teks": "Mau saya jual, untuk operasi cucu saya.",
+  "jeda": 1.8
+ },
+ {
+  "id": "b15",
+  "adegan": "nenek",
+  "tokoh": "aku",
+  "teks": "Aku terdiam. Hampir saja, aku mengambil napas anak orang lain.",
+  "jeda": 1.5
+ },
+ {
+  "id": "b16",
+  "adegan": "malam",
+  "tokoh": "lila",
+  "teks": "Kenapa gelangnya tidak Ayah ambil?",
+  "jeda": 0.6
+ },
+ {
+  "id": "b17",
+  "adegan": "malam",
+  "tokoh": "darma",
+  "teks": "Karena, bukan milik kita, Nak.",
+  "jeda": 0.9
+ },
+ {
+  "id": "b18",
+  "adegan": "malam",
+  "tokoh": "lila",
+  "teks": "Terus, Lila sembuhnya bagaimana?",
+  "jeda": 1.2
+ },
+ {
+  "id": "b19",
+  "adegan": "malam",
+  "tokoh": "darma",
+  "teks": "Kita minta, kepada Yang punya napas Lila.",
+  "jeda": 2.0
+ },
+ {
+  "id": "b20",
+  "adegan": "ember",
+  "tokoh": "aku",
+  "teks": "Paginya, ember pelku hilang. Kutemukan, di pos satpam. Isinya, bukan air.",
+  "jeda": 1.6
+ },
+ {
+  "id": "b21",
+  "adegan": "ember",
+  "tokoh": "jaka",
+  "teks": "Dari para sopir. Dari penjual kopi. Dari semua orang di terminal.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b22",
+  "adegan": "ember",
+  "tokoh": "jaka",
+  "teks": "Dua puluh tahun kamu menjaga tempat ini, Dar. Sekarang, giliran kami.",
+  "jeda": 2.0
+ },
+ {
+  "id": "b23",
+  "adegan": "sembuh",
+  "tokoh": "aku",
+  "teks": "Di samping ranjang Lila, ada seorang anak yang baru selesai dioperasi. Neneknya, tersenyum kepadaku.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b24",
+  "adegan": "sembuh",
+  "tokoh": "nenek",
+  "teks": "Cucu saya, sudah bisa bernapas lega, Nak.",
+  "jeda": 1.8
+ },
+ {
+  "id": "b25",
+  "adegan": "hikmah",
+  "tokoh": "aku",
+  "teks": "Kejujuran, tidak selalu dibalas dengan uang.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b26",
+  "adegan": "hikmah",
+  "tokoh": "aku",
+  "teks": "Tapi, selalu dilihat Allah.",
+  "jeda": 7.2
+ }
+]

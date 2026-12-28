@@ -31,6 +31,10 @@ const NAMA: Record<Tokoh, [string, string] | null> = {
   yudi: ['Yudi', '#a8d3dd'],
   fikri: ['Fikri', '#f3d27a'],
   nala: ['Nala', '#c9e3a8'],
+  darma: ['Darma', '#f5bf85'],
+  jaka: ['Pak Jaka', '#a9bfe6'],
+  nenek: ['Nenek', '#d9c3ea'],
+  lila: ['Lila', '#f6b7c6'],
 };
 
 /** Pecah teks panjang menjadi potongan pendek; durasinya sebanding dengan jumlah huruf. */
