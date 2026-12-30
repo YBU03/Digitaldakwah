@@ -42,10 +42,14 @@ const RUPA: Record<Pemeran, Rupa> = {
   jaka: {kulit: '#ad744b', kulitGelap: '#8a5835', baju: '#3f5488', bajuGelap: '#2f406b', sarung: ['#23283a', '#23283a', '#23283a'], rambut: '#4a4441'},
   nenek: {kulit: '#c08c63', kulitGelap: '#9a6b47', baju: '#7d6a9a', bajuGelap: '#62527c', sarung: ['#6b4a3a', '#8a6248', '#d9b88a'], rambut: '#e9e4ee'},
   lila: {kulit: '#c99168', kulitGelap: '#a5714a', baju: '#d9778f', bajuGelap: '#b75b73', sarung: ['#d9778f', '#d9778f', '#d9778f'], rambut: '#fbe6ea'},
+  dinda: {kulit: '#d0a078', kulitGelap: '#ad7d57', baju: '#4b4a78', bajuGelap: '#38375c', sarung: ['#7d6bb0', '#7d6bb0', '#7d6bb0'], rambut: '#d9ccf5'},
+  vio: {kulit: '#d6a981', kulitGelap: '#b2865f', baju: '#e8e4f0', bajuGelap: '#c3bdd2', sarung: ['#4f8f8a', '#4f8f8a', '#4f8f8a'], rambut: '#7fbfb0'},
+  mama: {kulit: '#c6936a', kulitGelap: '#a2714c', baju: '#b57a45', bajuGelap: '#935f32', sarung: ['#7a4a36', '#7a4a36', '#7a4a36'], rambut: '#f3e4c8'},
+  kakak: {kulit: '#c28d63', kulitGelap: '#9e6c47', baju: '#c0604f', bajuGelap: '#9c493b', sarung: ['#3d3a4a', '#3d3a4a', '#3d3a4a'], rambut: '#f1c9bb'},
   dimas: {kulit: '#c48a60', kulitGelap: '#a16a45', baju: '#e08a4a', bajuGelap: '#bd6c33', sarung: ['#2f6b4f', '#4a8f6b', '#e9dfb8'], rambut: '#1d1716'},
 };
 
-const HIJAB: Pemeran[] = ['rina', 'naya', 'ibu', 'salsa', 'sari', 'alya', 'nisa', 'tika', 'hana', 'ratna', 'nala', 'nenek', 'lila'];
+const HIJAB: Pemeran[] = ['rina', 'naya', 'ibu', 'salsa', 'sari', 'alya', 'nisa', 'tika', 'hana', 'ratna', 'nala', 'nenek', 'lila', 'dinda', 'vio', 'mama', 'kakak'];
 const CELANA: Pemeran[] = ['hendra', 'arif', 'bima', 'dani', 'raka', 'karto', 'ujang', 'yudi', 'fikri', 'darma', 'jaka'];
 const ANAK: Pemeran[] = ['dimas', 'naya', 'salsa', 'raka', 'alya', 'ujang', 'hana', 'fikri', 'nala', 'lila'];
 
@@ -116,7 +120,7 @@ const Kepala: React.FC<{siapa: Pemeran; r: Rupa; lihat: number; tunduk: number; 
               </>
             )}
             <path d={`M${-12 * s} ${-21 + alis * (alis < 0 ? 9 : -5)} Q0 ${-27 - alis * (alis < 0 ? 2 : 7)} ${13 * s} ${-19 - alis * 4}`} stroke={siapa === 'salim' ? '#eae5db' : '#2a1c18'} strokeWidth={siapa === 'salim' ? 7 : 6} fill="none" strokeLinecap="round" />
-            {(siapa === 'salim' || siapa === 'ibu' || siapa === 'karto' || siapa === 'nenek') && <path d={`M${s * 14} 2 l${s * 9} -4 M${s * 14} 7 l${s * 9} 2`} stroke={r.kulitGelap} strokeWidth={2.4} strokeLinecap="round" />}
+            {(siapa === 'salim' || siapa === 'ibu' || siapa === 'karto' || siapa === 'nenek' || siapa === 'mama') && <path d={`M${s * 14} 2 l${s * 9} -4 M${s * 14} 7 l${s * 9} 2`} stroke={r.kulitGelap} strokeWidth={2.4} strokeLinecap="round" />}
           </g>
         ))}
         {(siapa === 'hendra' || siapa === 'yudi') && (
@@ -223,8 +227,8 @@ export const Orang: React.FC<{
   langkah?: number;
   alas?: string | null;
   pejam?: boolean;
-  /** Baju Farhan selain koko, sarung, dan peci. */
-  busana?: 'kerja' | 'rumah' | 'ojek';
+  /** Baju selain bawaan tokoh; mukena untuk tokoh berhijab. */
+  busana?: 'kerja' | 'rumah' | 'ojek' | 'mukena';
   helm?: boolean;
   /** Air mata, 0 sampai 1. */
   air?: number;
@@ -234,8 +238,8 @@ export const Orang: React.FC<{
   const dialog = useContext(DialogContext);
   const celana = CELANA.includes(siapa) || busana === 'kerja';
   const polos = CELANA.includes(siapa) || HIJAB.includes(siapa);
-  const r = busana === 'ojek' ? {...RUPA[siapa], baju: '#e0702f', bajuGelap: '#b9541d'} : busana === 'kerja' ? {...RUPA[siapa], baju: '#6d7fa8', bajuGelap: '#53638a'} : busana === 'rumah' ? {...RUPA[siapa], baju: '#9aa7bd', bajuGelap: '#7b89a2'} : RUPA[siapa];
-  const id = `sr-${siapa}`;
+  const r = busana === 'mukena' ? {...RUPA[siapa], baju: '#f6f3ec', bajuGelap: '#d6d0c2', sarung: ['#f1ede3', '#f1ede3', '#f1ede3'] as [string, string, string], rambut: '#fffdf8'} : busana === 'ojek' ? {...RUPA[siapa], baju: '#e0702f', bajuGelap: '#b9541d'} : busana === 'kerja' ? {...RUPA[siapa], baju: '#6d7fa8', bajuGelap: '#53638a'} : busana === 'rumah' ? {...RUPA[siapa], baju: '#9aa7bd', bajuGelap: '#7b89a2'} : RUPA[siapa];
+  const id = `sr-${siapa}${busana ?? ''}`;
   const napas = Math.sin(f / 24 + siapa.length) * 1.8;
   const ayun = Math.sin(langkah) * 1;
   const goyang = langkah ? Math.abs(Math.cos(langkah)) * -7 : 0;
@@ -258,8 +262,8 @@ export const Orang: React.FC<{
       <ellipse cx={0} cy={6} rx={pose === 'berdiri' ? 104 : 165} ry={19} fill="#040a14" opacity={0.34} />
       {pose === 'berdiri' || pose === 'bangku' ? (
         <>
-          <Kaki x={-30 - jalanX} y={langkah ? Math.min(0, -ayun * 16) : 0} r={r} alas={alas} />
-          <Kaki x={30 + jalanX} y={langkah ? Math.min(0, ayun * 16) : 0} r={r} alas={alas} />
+          {busana !== 'mukena' && <Kaki x={-30 - jalanX} y={langkah ? Math.min(0, -ayun * 16) : 0} r={r} alas={alas} />}
+          {busana !== 'mukena' && <Kaki x={30 + jalanX} y={langkah ? Math.min(0, ayun * 16) : 0} r={r} alas={alas} />}
           {celana ? (
             <path d="M-62 -292 H62 L56 -20 H8 L0 -230 L-8 -20 H-56Z" fill="#33383f" />
           ) : pose === 'bangku' ? (
@@ -267,6 +271,7 @@ export const Orang: React.FC<{
           ) : (
             <>
               <path d={`M-66 -300 Q-84 -160 ${-70 - Math.abs(jalanX)} -24 Q0 -10 ${70 + Math.abs(jalanX)} -24 Q84 -160 66 -300Z`} fill={`url(#${id})`} />
+              {busana === 'mukena' && <path d="M-70 -40 Q-84 0 -78 10 Q0 22 78 10 Q84 0 70 -40Z" fill="#f1ede3" />}
               <path d={`M8 -290 Q${18 + jalanX} -150 ${2 + jalanX} -18`} stroke="#000" strokeOpacity={0.25} strokeWidth={8} fill="none" />
             </>
           )}
@@ -289,6 +294,7 @@ export const Orang: React.FC<{
         <path d={`M-40 ${-458 + napas} Q-86 -450 -88 -412 L-76 -262 Q0 -242 76 -262 L88 -412 Q86 -450 40 ${-458 + napas} Q0 -436 -40 ${-458 + napas}Z`} fill={r.baju} />
         <path d="M-88 -412 L-76 -262 Q-40 -252 -34 -252 Q-54 -340 -52 -452 Q-86 -450 -88 -412Z" fill={r.bajuGelap} opacity={0.6} />
         <path d="M-26 -461 Q0 -440 26 -461" stroke={r.bajuGelap} strokeWidth={9} fill="none" />
+        {busana === 'mukena' && <><path d="M-60 -470 Q-128 -350 -122 -214 Q0 -178 122 -214 Q128 -350 60 -470Z" fill="#fffdf8" stroke="#d6d0c2" strokeWidth={4} /><path d="M-118 -230 Q0 -194 118 -230" stroke="#b9a7dd" strokeWidth={7} strokeDasharray="10 7" fill="none" /></>}
         {busana === 'ojek' && <path d="M-84 -336 Q0 -318 84 -336 L82 -312 Q0 -294 -82 -312Z" fill="#f4f1e4" />}
         {busana === 'kerja' && <path d="M26 -392h34v22h-34z" fill="#e2b23c" />}
         <path d="M0 -446 V-352" stroke={r.bajuGelap} strokeWidth={12} />

@@ -1,0 +1,170 @@
+[
+ {
+  "id": "b01",
+  "adegan": "hook",
+  "tokoh": "batin",
+  "teks": "Enam jam antre tiket, aku sanggup.",
+  "jeda": 0.5
+ },
+ {
+  "id": "b02",
+  "adegan": "hook",
+  "tokoh": "batin",
+  "teks": "Satu jam antre salat, aku hampir menyerah.",
+  "jeda": 1.1
+ },
+ {
+  "id": "b03",
+  "adegan": "tiket",
+  "tokoh": "batin",
+  "teks": "Namaku Dinda. Delapan bulan aku menabung, demi konser malam ini.",
+  "jeda": 0.9
+ },
+ {
+  "id": "b04",
+  "adegan": "pamit",
+  "tokoh": "mama",
+  "teks": "Din, bawa mukena ini, ya.",
+  "jeda": 0.5
+ },
+ {
+  "id": "b05",
+  "adegan": "pamit",
+  "tokoh": "dinda",
+  "teks": "Bu, aku mau nonton konser. Bukan pengajian.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b06",
+  "adegan": "pamit",
+  "tokoh": "mama",
+  "teks": "Siapa tahu, ada yang perlu.",
+  "jeda": 0.9
+ },
+ {
+  "id": "b07",
+  "adegan": "pamit",
+  "tokoh": "batin",
+  "teks": "Mukena itu, kujejalkan ke dasar tas.",
+  "jeda": 1.1
+ },
+ {
+  "id": "b08",
+  "adegan": "azan",
+  "tokoh": "batin",
+  "teks": "Di depan stadion, azan magrib terdengar. Antrean musala, sudah mengular.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b09",
+  "adegan": "azan",
+  "tokoh": "vio",
+  "teks": "Ayo masuk, Din! Sebentar lagi mulai!",
+  "jeda": 0.9
+ },
+ {
+  "id": "b10",
+  "adegan": "azan",
+  "tokoh": "batin",
+  "teks": "Aku menghitung. Untuk idolaku, enam jam. Untuk Allah, satu jam saja, terasa lama.",
+  "jeda": 1.3
+ },
+ {
+  "id": "b11",
+  "adegan": "azan",
+  "tokoh": "dinda",
+  "teks": "Kamu duluan saja, Vi.",
+  "jeda": 1.2
+ },
+ {
+  "id": "b12",
+  "adegan": "pinjam",
+  "tokoh": "kakak",
+  "teks": "Kak, mukenanya habis. Boleh pinjam?",
+  "jeda": 0.6
+ },
+ {
+  "id": "b13",
+  "adegan": "pinjam",
+  "tokoh": "batin",
+  "teks": "Kupinjamkan mukena Ibu. Lalu dipinjam lagi. Dan lagi.",
+  "jeda": 0.7
+ },
+ {
+  "id": "b14",
+  "adegan": "pinjam",
+  "tokoh": "batin",
+  "teks": "Kuhitung. Tiga puluh tujuh orang.",
+  "jeda": 1.3
+ },
+ {
+  "id": "b15",
+  "adegan": "lagu",
+  "tokoh": "batin",
+  "teks": "Dari dalam stadion, lagu pertama dimulai. Lagu yang kutunggu, delapan bulan.",
+  "jeda": 1.0
+ },
+ {
+  "id": "b16",
+  "adegan": "lagu",
+  "tokoh": "batin",
+  "teks": "Anehnya, aku tidak menyesal.",
+  "jeda": 1.3
+ },
+ {
+  "id": "b17",
+  "adegan": "doa",
+  "tokoh": "dinda",
+  "teks": "Ya Allah, maafkan aku. Selama ini, panggilan-Mu, selalu kutunda.",
+  "jeda": 2.0
+ },
+ {
+  "id": "b18",
+  "adegan": "vio",
+  "tokoh": "vio",
+  "teks": "Din, masih antre, ya? Aku ikut.",
+  "jeda": 1.7
+ },
+ {
+  "id": "b19",
+  "adegan": "pulang",
+  "tokoh": "mama",
+  "teks": "Kok, mukenanya basah? Kehujanan?",
+  "jeda": 0.6
+ },
+ {
+  "id": "b20",
+  "adegan": "pulang",
+  "tokoh": "dinda",
+  "teks": "Bukan, Bu. Itu air wudu, tiga puluh tujuh orang.",
+  "jeda": 1.5
+ },
+ {
+  "id": "b21",
+  "adegan": "pulang",
+  "tokoh": "mama",
+  "teks": "Kan Ibu bilang. Siapa tahu, ada yang perlu.",
+  "jeda": 0.8
+ },
+ {
+  "id": "b22",
+  "adegan": "pulang",
+  "tokoh": "dinda",
+  "teks": "Ternyata, yang paling perlu itu, aku.",
+  "jeda": 1.9
+ },
+ {
+  "id": "b23",
+  "adegan": "hikmah",
+  "tokoh": "batin",
+  "teks": "Kita boleh menyukai banyak hal.",
+  "jeda": 0.6
+ },
+ {
+  "id": "b24",
+  "adegan": "hikmah",
+  "tokoh": "batin",
+  "teks": "Tapi, jangan sampai untuk Allah, hanya sisa waktu.",
+  "jeda": 5.8
+ }
+]

@@ -52,6 +52,11 @@ TOKOH = {
     "jaka": (PRIA, "+1%", "-7Hz", 0.91),
     "nenek": (WANITA, "-15%", "-10Hz", 0.9),
     "lila": (WANITA, "-1%", "+15Hz", 1.2),
+    "batin": (WANITA, "-5%", "+1Hz", 1.01),
+    "dinda": (WANITA, "-3%", "+2Hz", 1.02),
+    "vio": (WANITA, "+5%", "+8Hz", 1.09),
+    "mama": (WANITA, "-11%", "-8Hz", 0.93),
+    "kakak": (WANITA, "-2%", "-5Hz", 0.96),
     "dimas": (WANITA, "+4%", "+14Hz", 1.2),
 }
 # Ejaan khusus untuk pelafalan. Teks di layar tidak berubah.
