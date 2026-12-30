@@ -60,7 +60,7 @@ TOKOH = {
     "dimas": (WANITA, "+4%", "+14Hz", 1.2),
 }
 # Ejaan khusus untuk pelafalan. Teks di layar tidak berubah.
-UCAPAN = {"Allah": "Alloh", "di-PHK": "di pe-ha-ka"}
+UCAPAN = {"Allah": "Alloh", "-Mu": "mu", "-Nya": "nya", "-Ku": "ku", "di-PHK": "di pe-ha-ka"}
 
 
 async def buat(baris, tujuan, pagar):
@@ -93,9 +93,12 @@ def main():
     audio = Path("public/audio") / nama
     naskah = json.loads((dasar / "naskah.json").read_text())
 
+    # Tanpa id: semua baris dibuat. Dengan id (misalnya b17): hanya baris itu.
+    pilih = sys.argv[2:]
+
     async def semua():
         pagar = asyncio.Semaphore(2)
-        await asyncio.gather(*(buat(b, audio / f"{b['id']}.wav", pagar) for b in naskah))
+        await asyncio.gather(*(buat(b, audio / f"{b['id']}.wav", pagar) for b in naskah if not pilih or b["id"] in pilih))
 
     asyncio.run(semua())
     t, keluar = 1.6, []
